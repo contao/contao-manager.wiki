@@ -1,0 +1,11 @@
+# Hosting-Anbieter
+
+Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Eventuelle Probleme sowie deren Lösungen sind auf den jeweiligen Unterseiten vermerkt.
+
+* cyon GmbH
+
+## Hilf mit!
+
+Hast Du den Contao Manager bei einem Hosting-Anbieter installiert, der noch nicht in der obigen Liste steht? Oder hast Du ein Paket gebucht, das noch nicht auf der Unterseite des Hosting-Anbieters aufgeführt ist?
+
+Dann hilf uns bitte, indem Du die entsprechende Seite direkt hier auf GitHub.com bearbeitest und die Informationen ergänzt. Auch ein einfaches "läuft" ist für uns eine wertvolle Rückmeldung. ;)
