@@ -2,7 +2,7 @@
 
 Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Eventuelle Probleme sowie deren Lösungen sind auf den jeweiligen Unterseiten vermerkt.
 
-* cyon GmbH
+* [[cyon GmbH]]
 
 ## Hilf mit!
 
