@@ -8,4 +8,4 @@
 
 ## Anmerkung
 
-Der Contao Manager läuft in allen Paketen.
+Der Contao Manager läuft in allen getesteten Paketen.
