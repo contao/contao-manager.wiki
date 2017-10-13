@@ -23,7 +23,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[Metanet]]
 * [[Novatrend]]
 
-## Hilf mit!
+# Hilf mit!
 
 Hast Du den Contao Manager bei einem Hosting-Anbieter installiert, der noch nicht in der obigen Liste steht? Oder hast Du ein Paket gebucht, das noch nicht auf der Unterseite des Hosting-Anbieters aufgeführt ist?
 
