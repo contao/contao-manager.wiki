@@ -2,8 +2,26 @@
 
 Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Eventuelle Probleme sowie deren Lösungen sind auf den jeweiligen Unterseiten vermerkt.
 
-* [[Cyon]]
+## Deutschland
+
+* [[1und1]]
+* [[All-Inkl]]
 * [[Domainfactory]]
+* [[Hetzner]]
+* [[HostEurope]]
+* [[Hostingwerk]]
+* [[Mittwald]]
+* [[Netcup]]
+* [[Strato]]
+* [[Uberspace]]
+* [[Webgo]]
+* [[WebhostOne]]
+
+## Schweiz
+
+* [[Cyon]]
+* [[Metanet]]
+* [[Novatrend]]
 
 ## Hilf mit!
 
