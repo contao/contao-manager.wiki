@@ -9,8 +9,8 @@
 
 ## Nicht unterstützte Pakete
 
-* ManagedHosting Basic
-* ManagedHosting Medium
+* [ManagedHosting Basic](https://www.df.eu/de/webhosting/)
+* [ManagedHosting Medium](https://www.df.eu/de/webhosting/)
 
 ## Anmerkungen
 
