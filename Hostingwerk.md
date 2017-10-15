@@ -1,11 +1,9 @@
 # Hostingwerk
 
-| Q | A |
-| --- | --- |
-| Webseite | <https://hostingwerk.de/> |
-| Getestete Pakete | All-In, Managed vServer |
-| PHP-Pfad | `/usr/bin/php` |
+* Webseite: <https://hostingwerk.de/>
+* PHP-Pfad: `/usr/bin/php`
 
-## Anmerkung
+## Unterstütze Pakete
 
-Der Contao Manager läuft in allen getesteten Paketen.
+* [All-In](https://hostingwerk.de/#paket)
+* [Managed vServer](https://hostingwerk.de/managed-vserver)
