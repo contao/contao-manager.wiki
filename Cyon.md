@@ -1,11 +1,10 @@
 # cyon GmbH
 
-| Q | A |
-| --- | --- |
-| Webseite | <https://www.cyon.ch/> |
-| Getestete Pakete | Single, Double, Triple, Speedserver, Agencyserver |
-| PHP-Pfad | `/opt/alt/php{major}{minor}/usr/bin/php` |
+* Webseite: <https://www.cyon.ch/>
+* PHP-Pfad: `/opt/alt/php{major}{minor}/usr/bin/php`
 
-## Anmerkung
+## Unterstütze Pakete
 
-Der Contao Manager läuft in allen getesteten Paketen.
+* [Single, Double, Triple](https://www.cyon.ch/webhosting/)
+* [Speedserver](https://www.cyon.ch/speedserver/)
+* [Agencyserver](https://www.cyon.ch/agencyserver/)
