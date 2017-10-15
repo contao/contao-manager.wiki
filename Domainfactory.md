@@ -6,3 +6,12 @@
 ## Unterstütze Pakete
 
 * [Managed Server](https://www.df.eu/de/server-hosting/)
+
+## Nicht unterstützte Pakete
+
+* ManagedHosting Basic
+* ManagedHosting Medium
+
+## Anmerkungen
+
+Bei den Paketen "ManagedHosting Basic" und "ManagedHosting Medium" stehen nicht genug Skriptlaufzeit und PHP Memory-Limit zur Verfügung. Je nachdem, welche und wie viele Pakete über den Contao Manager installiert werden sollen, kann es auch in den höheren ManagedHosting-Paketen noch zu Problemen kommen.
