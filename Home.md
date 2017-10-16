@@ -12,7 +12,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[Hostingwerk]]
 * [[hostNET]]
 * [[Mittwald]]
-* [[Netcup]]
+* [[netcup]]
 * [[Strato]]
 * [[Timme Hosting]]
 * [[Uberspace]]
