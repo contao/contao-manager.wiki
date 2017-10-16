@@ -21,7 +21,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 
 ## Schweiz
 
-* [[Cyon]]
+* [[cyon]]
 * [[Metanet]]
 * [[Novatrend]]
 
