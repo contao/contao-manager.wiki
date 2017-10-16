@@ -9,4 +9,4 @@
 
 ## Anmerkungen
 
-Der Memory-Limit von 1 GB greift auch für Prozesse auf der Konsole (Contao Manager).
+Das Memory-Limit von 1 GB greift auch für Prozesse auf der Konsole (Contao Manager).
