@@ -1,15 +1,8 @@
+# Strato
 
 * Webseite: <https://www.strato.de/>
-
-
-## Unterstützte Pakete
-
-
-
-## Nicht unterstützte Pakete
-
-
+* PHP-Pfad:
 
 ## Anmerkungen
 
-Bei Strato fehlt in allen Shared Hosting Paketen die intl-Extension und soll nach letzter Aussage vom Strato-Support auch nicht freigeschaltet werden.
+Bei Strato fehlt in allen Shared-Hosting-Paketen die `intl`-Extension, die für den Betrieb von Contao 4 benötigt wird. Nach letzter Aussage des Strato-Supports wird die Extension auch nicht hinzugefügt.
