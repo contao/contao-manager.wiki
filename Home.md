@@ -14,6 +14,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[Mittwald]]
 * [[Netcup]]
 * [[Strato]]
+* [[Timme Hosting]]
 * [[Uberspace]]
 * [[Webgo]]
 * [[WebhostOne]]
