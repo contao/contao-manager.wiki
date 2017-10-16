@@ -13,3 +13,5 @@
 ## Anmerkungen
 
 Der Contao Manager funktioniert auch in den Spezialtarifen "GoPaket Platin", "CMS Pro" und "CMS Power".
+
+GoPaket Platin ab Contao 4.4.6 nicht mehr mit PHP 5.6 möglich, nur noch mit PHP 7.*.
