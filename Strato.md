@@ -1,4 +1,3 @@
-# Strato
 
 * Webseite: <https://www.strato.de/>
 
