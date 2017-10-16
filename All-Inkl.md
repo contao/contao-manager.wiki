@@ -2,6 +2,8 @@
 
 * Webseite: <https://all-inkl.com/>
 * PHP-Pfad: `/usr/bin/php{major}{minor}`
+* Beispiel für PHP 7.1: `/usr/bin/php71`
+
 
 ## Unterstützte Pakete
 
