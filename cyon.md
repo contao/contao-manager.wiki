@@ -1,4 +1,4 @@
-# cyon GmbH
+# cyon
 
 * Webseite: <https://www.cyon.ch/>
 * PHP-Pfad: `/opt/alt/php{major}{minor}/usr/bin/php`
