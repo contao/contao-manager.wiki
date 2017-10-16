@@ -6,3 +6,4 @@
 ## Unterstützte Pakete
 
 * [All-Inkl Premium](https://all-inkl.com/webhosting/)
+* [All-Inkl Business](https://all-inkl.com/webhosting/)
