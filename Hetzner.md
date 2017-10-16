@@ -18,3 +18,4 @@ AddType application/x-httpd-php71 .php
 ```
 
 Das PHP Memory-Limit von 384 MB (Konsole und Web) darf nicht überschritten werden, was bei größeren Paketen und Abhängigkeitsprüfungen zu Problemen führt.
+Kleinere Pakete sind insbesondere wegen Memory Limit und fehlendem ssh-Zugang (für den Notfall) nicht geeignet.
