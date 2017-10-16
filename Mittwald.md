@@ -2,7 +2,7 @@
 * PHP-Pfad: `/usr/local/bin/php-cli`
 
 ## Unterstützte Pakete
-
+* [Managed vServer]https://www.mittwald.de/hosting/vserver)
 * [XL](https://www.mittwald.de/hosting/webhosting)
 
 
