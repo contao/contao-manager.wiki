@@ -1,4 +1,3 @@
-# netcup
 
 * Webseite: <https://www.netcup.de/>
 * PHP-Pfad: `/opt/plesk/php/{major}.{minor}/bin/php`
