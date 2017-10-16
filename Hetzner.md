@@ -1,7 +1,7 @@
 # Hetzner
 
 * Webseite: <https://www.hetzner.de/>
-* PHP Pfad: `/usr/bin/php71`
+* PHP Pfad: `/usr/bin/php{major}{minor}`
 
 ## Unterstützte Pakete
 
@@ -9,8 +9,12 @@
 
 ## Anmerkung
 
-Die htaccess muss erweitert werden um z.B. PHP 7.1 nutzen zu können 
-`FcgidWrapper "/home/httpd/cgi-bin/php71-fcgi-starter.fcgi" .php
+Die htaccess muss erweitert werden, um z.B. PHP 7.1 nutzen zu können.
+
+```
+FcgidWrapper "/home/httpd/cgi-bin/php71-fcgi-starter.fcgi" .php
 Action application/x-httpd-php71 /cgi-sys/php71-fcgi-starter.fcgi
-AddType application/x-httpd-php71 .php`
-Das PHP Memory-Limit von 384MB, auch für Konsolen-Tasks, darf nicht überschritten werden. Was bei größeren Paketen und Abhängigkeitsprüfungen zu Problemen führt.
+AddType application/x-httpd-php71 .php
+```
+
+Das PHP Memory-Limit von 384 MB (Konsole und Web) darf nicht überschritten werden, was bei größeren Paketen und Abhängigkeitsprüfungen zu Problemen führt.
