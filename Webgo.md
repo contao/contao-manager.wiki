@@ -8,7 +8,7 @@
 * [Profi](https://www.webgo.de/webhosting/)
 * [Business](https://www.webgo.de/webhosting/)
 * [Power](https://www.webgo.de/webhosting/)
-* [Managed SSD vServer] (https://www.webgo.de/managed-server/managed-ssd-vserver/)
+* [Managed SSD vServer](https://www.webgo.de/managed-server/managed-ssd-vserver/)
 
 ## Anmerkungen
 
