@@ -13,4 +13,8 @@ Aufgrund des "Managed-Root"-Ansatzes sollten alle angebotenen Pakete problemlos 
 
 ## Installation ohne Konsole
 
-Ohne Konsole könnt Ihr die Oberfläche "easyTecc" nutzen. Hier legt Ihr erst eine neue Domain an, ohne den DocumentRoot direkt auf das `/web`-Verzeichnis zu setzen. Damit sind dann die FTP-Einstellungen bereits sinnvoll gesetzt. Danach öffnet Ihr noch einmal die Domain und setzt den DocumentRoot auf das spätere `/web`-Verzeichnis um und kopiert den Manager wie gewohnt per FTP.
+Ohne Konsole könnt Ihr die Oberfläche "easyTecc" nutzen.
+
+Hier legt Ihr erst eine neue Domain an, ohne den DocumentRoot direkt auf das `/web`-Verzeichnis zu setzen. Damit sind dann die FTP-Einstellungen bereits sinnvoll gesetzt.
+
+Danach öffnet Ihr noch einmal die Domain und setzt den DocumentRoot auf das spätere `/web`-Verzeichnis um und kopiert den Manager wie gewohnt per FTP.
