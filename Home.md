@@ -4,7 +4,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 
 ## Deutschland
 
-* [[1&1]]
+* [[1&amp;1]]
 * [[All-Inkl]]
 * [[Domainfactory]]
 * [[Hetzner]]
