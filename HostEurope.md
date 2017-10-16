@@ -7,3 +7,7 @@
 
 * [Webserver Basic](https://www.hosteurope.de/WebServer/)
 * [Webserver Medium](https://www.hosteurope.de/WebServer/)
+
+## Nicht unterstützte Pakete
+
+* [Alle Webhosting-Pakete](https://www.hosteurope.de/WebHosting/)
