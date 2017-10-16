@@ -6,3 +6,4 @@
 ## Unterstützte Pakete
 
 * [Webserver Basic](https://www.hosteurope.de/WebServer/)
+* [Webserver Medium](https://www.hosteurope.de/WebServer/)
