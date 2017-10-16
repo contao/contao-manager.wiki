@@ -16,7 +16,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[Strato]]
 * [[Timme Hosting]]
 * [[Uberspace]]
-* [[Webgo]]
+* [[webgo]]
 * [[WebhostOne]]
 
 ## Schweiz
