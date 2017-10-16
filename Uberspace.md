@@ -9,4 +9,4 @@
 
 ## Anmerkungen
 
-Der PHP Memory-Limit für den Contao Manager ist auch auf der Konsole auf 1 GB beschränkt.
+Der Memory-Limit von 1 GB greift auch für Prozesse auf der Konsole (Contao Manager).
