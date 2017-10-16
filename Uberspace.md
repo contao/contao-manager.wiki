@@ -6,3 +6,7 @@
 ## Unterstützte Pakete
 
 * [Uberspace](https://uberspace.de/)
+
+## Anmerkungen
+
+Der PHP Memory-Limit für den Contao Manager ist auch auf der Konsole auf 1 GB beschränkt.
