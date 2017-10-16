@@ -1,4 +1,3 @@
-# Webgo
 
 * Webseite: <https://www.webgo.de/>
 * PHP-Pfad: `/usr/bin/php{major}{minor}`
