@@ -6,3 +6,5 @@
 ## Unterstützte Pakete
 
 * [Single-App](https://www.webhostone.de/webspace.html)
+* [Multi-App](https://www.webhostone.de/webspace.html)
+* [Power-App](https://www.webhostone.de/webspace.html)
