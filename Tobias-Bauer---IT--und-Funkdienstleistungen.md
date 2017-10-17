@@ -1,7 +1,10 @@
 # Tobias Bauer - IT- und Funkdienstleistungen
 
 * Webseite: <https://www.tb-itf.de/>
-* PHP-Pfad: `/usr/bin/php` bzw. `/opt/alt-php[0-4]/bin/php`
+* PHP-Pfad: 
+   * `/usr/bin/php{major}{major}` 
+   * `/usr/bin/php` (Standardversion: aktuell 7.0)
+   * `/opt/alt-php[0-4]/bin/php` (laut Dokumentation)
 
 ## Unterstützte Pakete
 
