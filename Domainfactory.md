@@ -15,4 +15,4 @@
 
 ## Anmerkungen
 
-Bei den Paketen "ManagedHosting Basic" und "ManagedHosting Medium" stehen nicht genug Skriptlaufzeit und PHP Memory-Limit für den Contao Manager zur Verfügung. Abhängig von der Art und Menge der zu installierenden Pakete, kann es auch in den größeren Paketen zu Problemen kommen.
+Bei den Paketen "ManagedHosting Basic", "ManagedHosting Medium" und "ManagedHosting Professional" stehen nicht genug Skriptlaufzeit und PHP Memory-Limit für den Contao Manager zur Verfügung. Abhängig von der Art und Menge der zu installierenden Pakete, kann es auch in den größeren Paketen zu Problemen kommen.
