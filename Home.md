@@ -22,13 +22,17 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 
 ## Frankreich
 
-* [[OVH]] -> Funktioniert nicht
+* [[OVH]]
 
 ## Schweiz
 
 * [[cyon]]
 * [[Metanet]]
 * [[Novatrend]]
+
+## Österreich
+
+* [[World4You]]
 
 # Hilf mit!
 
