@@ -13,7 +13,7 @@
 
 ### PHP-Einstellungen anpassen
 
-Damit der Contao Manager verwendet werden kann, muss die PHP-Funktion `proc_open` und `proc_close` im my.cyon aktiviert werden.
+Damit der Contao Manager verwendet werden kann, muss die PHP-Funktion `proc_open` und `proc_close` im [my.cyon](https://my.cyon.ch/) aktiviert werden.
 
 ![PHP Einstellungen](images/cyon-php-config.png)
 
