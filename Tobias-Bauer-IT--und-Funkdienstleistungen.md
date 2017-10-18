@@ -5,7 +5,7 @@
 
 ## Unterstützte Pakete
 
-* [Hosting Pakete](https://www.tb-itf.de/produktmatrix.html)
+* [Hosting S, M, L, XL](https://www.tb-itf.de/produktmatrix.html)
 
 ## Anmerkungen
 
