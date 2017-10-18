@@ -16,7 +16,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[netcup]]
 * [[Strato]]
 * [[Timme Hosting]]
-* [[Tobias Bauer - IT- und Funkdienstleistungen]]
+* [[Tobias Bauer IT- und Funkdienstleistungen]]
 * [[Uberspace]]
 * [[webgo]]
 * [[WebhostOne]]
