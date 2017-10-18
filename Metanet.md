@@ -1,7 +1,7 @@
 # Metanet
 
 * Webseite: <https://www.metanet.ch/>
-* PHP-Pfad: `/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin`
+* PHP-Pfad: 
 
 ## Unterstützte Pakete
 
