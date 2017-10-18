@@ -9,4 +9,4 @@
 
 ## Anmerkungen
 
-"Hosting S" beinhaltet keinen SSH Zugriff. Contao 4 ist somit nur über den Contao Manager installierbar.
+Das "Hosting S" beinhaltet keinen SSH Zugriff, daher ist Contao 4 nur über den Contao Manager installierbar.
