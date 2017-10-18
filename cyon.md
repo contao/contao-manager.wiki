@@ -9,7 +9,7 @@
 * [Speedserver](https://www.cyon.ch/speedserver/)
 * [Agencyserver](https://www.cyon.ch/agencyserver/)
 
-## Konfiguration des Hostings
+## Anmerkungen
 
 ### PHP-Einstellungen anpassen
 
