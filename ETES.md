@@ -9,4 +9,4 @@
 
 ## Anmerkungen
 
-Das kleine Paket enthält keinen SSH-Zugang und ist daher für rasche Notfall-Aktionen auf dem Server eher weniger geeignet.
+Das kleine Paket enthält keinen SSH-Zugang und ist daher für rasche Notfall-Aktionen auf dem Server nicht geeignet.
