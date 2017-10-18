@@ -21,10 +21,6 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[webgo]]
 * [[WebhostOne]]
 
-## Frankreich
-
-* [[OVH]]
-
 ## Schweiz
 
 * [[cyon]]
