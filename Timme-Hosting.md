@@ -1,4 +1,4 @@
-# Timme Hosting > nginx-Webhosting
+# Timme Hosting
 
 * Webseite: <https://www.timmehosting.de/>
 * PHP-Pfad: `/opt/php-{major}.{minor}/bin/php`
@@ -14,4 +14,4 @@
 keine
 
 ## Anmerkungen
-Läuft problemlos, ist aber nicht ganz intuitiv einzurichten. Einfach den Support kontaktieren für schnelle, unkomplizierte Hilfe.
+Läuft problemlos, ist aber nicht ganz intuitiv einzurichten. Einfach den Support kontaktieren für schnelle, unkomplizierte Hilfe. Timme Hosting ist spezialisiert auf nginx Server.
