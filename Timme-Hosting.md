@@ -1,5 +1,5 @@
 # Timme Hosting 
-## nginx-Webhosting
+nginx-Webhosting
 
 * Webseite: <https://www.timmehosting.de/>
 * PHP-Pfad: `/opt/php-{major}.{minor}/bin/php`
