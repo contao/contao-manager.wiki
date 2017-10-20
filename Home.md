@@ -25,6 +25,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 
 * [[cyon]]
 * [[Metanet]]
+* [[Netland]]
 * [[Novatrend]]
 
 ## Österreich
