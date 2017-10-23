@@ -30,6 +30,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 
 ## Österreich
 
+* [[easyname]]
 * [[World4You]]
 
 # Hilf mit!
