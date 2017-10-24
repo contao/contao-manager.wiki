@@ -6,7 +6,7 @@
 ## Unterstützte Pakete
 
 * [Domainserver Pro](https://www.world4you.com/de/webhosting.html)
-* [Best Seller Domainserver]
+* Best Seller Domainserver (zur Zeit "Domainserver 2017")
 
 ## Anmerkungen
 
