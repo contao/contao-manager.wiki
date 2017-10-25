@@ -5,8 +5,7 @@
 
 ## Unterstützte Pakete
 
-* [Webhosting 8000](https://www.netcup.de/hosting/)
-* Webhosting 2000 - getestet inclusive kostenlosen Theme von https://rocksolidthemes.com/
+* [Webhosting 2000, Webhosting 8000](https://www.netcup.de/hosting/)
 
 ## Anmerkungen
 
