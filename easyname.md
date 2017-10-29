@@ -3,7 +3,7 @@
 * Webseite: <https://www.easyname.at/>
 * PHP-Pfad: `/usr/bin/php{major}`
 
-## Unterstützte Pakete
+## Nicht unterstützte Pakete
 
 * [Large, Unlimited](https://www.easyname.at/de/hosting)
 
