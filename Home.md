@@ -14,13 +14,13 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[hostNET]]
 * [[Mittwald]]
 * [[netcup]]
+* [[nodeeps]]
 * [[Strato]]
 * [[Timme Hosting]]
 * [[Tobias Bauer IT- und Funkdienstleistungen]]
 * [[Uberspace]]
 * [[webgo]]
 * [[WebhostOne]]
-* [[nodeeps]]
 
 ## Schweiz
 
