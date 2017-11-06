@@ -1,7 +1,7 @@
 # Hostingwerk
 
 * Webseite: <https://hostingwerk.de/>
-* PHP-Pfad: `/usr/bin/php`
+* PHP-Pfad: `/usr/bin/php-{major}.{minor}`
 
 ## Unterstützte Pakete
 
