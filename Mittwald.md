@@ -1,7 +1,7 @@
 # Mittwald
 
 * Webseite: <https://www.mittwald.de/>
-* PHP-Pfad: `/usr/local/bin/php-cli`
+* PHP-Pfad: `/usr/local/bin/php_cli`
 
 ## Unterstützte Pakete
 
