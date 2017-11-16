@@ -1,6 +1,9 @@
 # exigo ag
 
 * Webseite: <https://www.exigo.ch/>
+* Pfad PHP 5 /usr/bin/php5
+* Pfad PHP 7 /usr/bin/php7.0
+
 
 ## Webhosting Pakete die Contao unterstützen
 
@@ -13,4 +16,4 @@ Alle Webhostings sind per SSH erreichbar.
 
 ## Anmerkungen
 
-Anleitung für Installation von Contao unter <https://www.exigo.ch/de/support/webhosting-support/linux-hosting/>
+Anleitung für Installation von Contao unter <https://www.exigo.ch/de/support/webhosting-support/linux-hosting/installation-contao/>
