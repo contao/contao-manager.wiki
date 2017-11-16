@@ -1,8 +1,8 @@
 # exigo ag
 
 * Webseite: <https://www.exigo.ch/>
-* Pfad PHP 5 /usr/bin/php5
-* Pfad PHP 7 /usr/bin/php7.0
+* Pfad PHP 5 `/usr/bin/php5`
+* Pfad PHP 7 `/usr/bin/php7.0`
 
 
 ## Webhosting Pakete die Contao unterstützen
