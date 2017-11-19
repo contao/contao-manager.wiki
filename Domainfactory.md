@@ -23,3 +23,8 @@ In den "ManagedServer"-Paketen läuft der Contao Manager je nach Einstellungen m
 Über den technischen Support der DomainFactory können die Servergrenzen bei Managed Servern wie beschrieben jederzeit angehoben werden, in der Regel ist eine Anhebung von 100 MB auf 512 MB pro Aufruf erforderlich. Dies gilt nur für die speicherintensive Installation und Update, nicht für den laufenden Betrieb.
 
 Wichtig ist bei allen Paketen, das die intl-Erweiterung aktiviert ist (PHP in der Extendedversion benutzen) und auf der Kommandozeile mindestens PHP 5.6 (empfohlen: Kommandozeilenaufruf per `php7.1.6-cli` statt `php`) läuft.
+
+
+## Erfahrungen
+
+19.11.2017: Ich habe den Tarif "Managed Hosting Professional" und keine Probleme, den Contao-Manager und in der Folge Contao 4.4.x zu installieren. Dazu habe ich den Contao-Manager per FTP ins Verzeichnis "web" hochgeladen und via Browser aufgerufen. Bei den vorbereitenden Arbeiten wie MySQL-Datenbank einrichten und Subdomain anlegen, habe ich für die Domain PHP-Version 7.7.1 (Standard/Stable) gewählt und im PHPini-Editor die Erweiterung "intl" aktiviert. Probleme hatte ich lediglich anschließend bei dem Versuch, über den Contao-Manager eine Erweiterung zu installieren; hier reichen die 100 MB RAM des Tarifs nicht aus.
