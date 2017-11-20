@@ -1,7 +1,7 @@
 # HostEurope
 
 * Webseite: <https://www.hosteurope.de>
-* PHP-Pfad: `/usr/local/bin/php{major}.{minor}`
+* PHP-Pfad: `/usr/local/bin/php{major}.{minor}` (_Anmerkung:_ laut [hosteurope.de/faq/webhosting/skripte/skript-pfadangaben](https://www.hosteurope.de/faq/webhosting/skripte/skript-pfadangaben/) und laut HostEurope Support stimmt dieser Pfad nicht)
 
 ## Unterstützte Pakete
 
@@ -21,4 +21,4 @@ Info des HostEurope-Supports per E-Mail vom 03.08.2017:
 
 ## Links
 
- - [Blog-Artikel von HostEurope zur Installation von Contao 4](https://www.hosteurope.de/blog/contao-installieren/)
+ - [Blog-Artikel von HostEurope zur Installation von Contao 4](https://www.hosteurope.de/blog/contao-installieren/) (_Anmerkung:_ dieser Artikel beinhaltet falsche und fehlende Informationen zur Installation von Contao 4)
