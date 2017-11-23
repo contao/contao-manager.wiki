@@ -5,12 +5,15 @@
 
 ## Unterstützte Pakete
 
-Der Contao Manager ist auf allen von Mittwald angebotenen Paketen lauffähig:
 * [Webhosting](https://www.mittwald.de/hosting/webhosting)
 * [Managed vServer](https://www.mittwald.de/hosting/vserver)
 * [Managed Server](https://www.mittwald.de/hosting/managed-server)
+* [Managed Cluster](https://www.mittwald.de/hosting/managed-cluster)
+* [Virtual Root Server](https://www.mittwald.de/hosting/virtual-root-server)
+* [Dedicated Rootserver](https://www.mittwald.de/hosting/hostingrootserver)
 
 ## Softwaremanager (1-Klick-Installation)
+
 Mittwald bietet seinen Kunden über den Softwaremanager immer ein aktuelles Contao 4.x mit vorinstalliertem Contao Manager an, der von "Haus aus" funktioniert und keine Anpassung des PHP-CLI-Pfads benötigt.
 
 ## Zusätzliche Information
