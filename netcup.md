@@ -5,7 +5,7 @@
 
 ## Unterstützte Pakete
 
-* [Webhosting 2000, Webhosting 8000](https://www.netcup.de/hosting/)
+* [Webhosting 2000, Webhosting 4000, Webhosting 8000](https://www.netcup.de/hosting/)
 
 ## Anmerkungen
 
