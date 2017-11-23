@@ -1,7 +1,7 @@
 # 1&1
 
 * Webseite: <https://www.1und1.de/>
-* PHP-Pfad: `/usr/bin/php{major}{minor}`
+* PHP-Pfad: `/usr/bin/php{major}.{minor}-cli`
 
 ## Unterstützte Pakete
 
