@@ -1,7 +1,7 @@
 # Tobias Bauer IT- und Funkdienstleistungen
 
 * Webseite: <https://www.tb-itf.de/>
-* PHP-Pfad: `/usr/bin/php{major}{major}` 
+* PHP-Pfad: `/usr/bin/php{major}{minor}` 
 
 ## Unterstützte Pakete
 
