@@ -1,11 +1,13 @@
 # Uberspace
 
 * Webseite: <https://uberspace.de/>
-* PHP-Pfad: `/package/host/localhost/php-{major}.{minor}/bin/php`
+* PHP-Pfad:
+  - Uberspace 6: `/package/host/localhost/php-{major}.{minor}/bin/php`
+  - Uberspace 7: `/usr/bin/php` 
 
 ## Unterstützte Pakete
 
-* [Uberspace](https://uberspace.de/)
+* [Uberspace 6 / Uberspace 7](https://uberspace.de/)
 
 ## Anmerkungen
 
