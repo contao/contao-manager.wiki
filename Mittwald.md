@@ -16,4 +16,4 @@
 
 Mittwald bietet seinen Kunden über den Softwaremanager immer ein aktuelles Contao 4.x mit vorinstalliertem Contao Manager an, der von "Haus aus" funktioniert und keine Anpassung des PHP-CLI-Pfads benötigt.
 
-Ab Version 1.0.0-beta11 wird Mittwald auch vom Manager automatisch erkannt.
+Ab Version 1.0.0-beta11 wird Mittwald auch vom Contao Manager automatisch erkannt.
