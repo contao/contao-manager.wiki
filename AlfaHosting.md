@@ -1,4 +1,4 @@
-* Webseite: <https://alfahosting.de//>
+* Webseite: <https://alfahosting.de/>
 * PHP-Pfad: `/usr/bin/php{major}.{minor}`
 
 ## Hinweise
