@@ -4,7 +4,7 @@
 * PHP-Pfad: `/usr/bin/php{major}{minor}`
 
 ## Unterstützte Pakete
-
+* [Platin] (https://www.webgo.de/gopakete/platin/)
 * [Profi](https://www.webgo.de/webhosting/)
 * [Business](https://www.webgo.de/webhosting/)
 * [Power](https://www.webgo.de/webhosting/)
