@@ -9,6 +9,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[All-Inkl]]
 * [[Domainfactory]]
 * [[ETES]]
+* [[goneo]]
 * [[Hetzner]]
 * [[HostEurope]]
 * [[Hostingwerk]]
