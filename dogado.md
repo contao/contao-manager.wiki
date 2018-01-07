@@ -1,6 +1,6 @@
 # dogado
 
-* Webseite: <https://www.dogada.de/>
+* Webseite: <http://www.dogada.de/>
 * PHP-Pfad: `/opt/plesk/php/7.1/bin/php`
 
 ## Unterstütztes Paket
