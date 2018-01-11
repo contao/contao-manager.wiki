@@ -5,4 +5,4 @@
 
 ## Unterstützte Pakete
 
-* [Webhosting](https://www.1blu.de/webhosting/)
+* [Performance Paket L](https://www.1blu.de/webhosting/performancepakete/)
