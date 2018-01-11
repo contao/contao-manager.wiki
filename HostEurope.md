@@ -1,7 +1,9 @@
 # HostEurope
 
 * Webseite: <https://www.hosteurope.de>
-* PHP-Pfad: `/usr/bin/php{major}.{minor}`
+* PHP-Pfade: 
+    * `/usr/bin/php{major}.{minor}`
+    * `/opt/plesk/php/{major}.{minor}/bin/php`
 
 ## Unterstützte Pakete
 
