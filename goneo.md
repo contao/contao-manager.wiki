@@ -5,9 +5,5 @@
 
 ## Unterstützte Pakete
 
-* [Webserver Pakete](https://www.goneo.de/webserver/webserver.html)
-
-## Hinweis
-Andere Pakete wurden noch nicht getestet.
-
+* [Webserver Start, Profi, Premium](https://www.goneo.de/webserver/webserver.html)
 
