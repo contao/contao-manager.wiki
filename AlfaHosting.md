@@ -5,7 +5,7 @@
 
 ## Unterstützte Pakete
 
-* [Multi-Tarife](https://alfahosting.de/webhosting-professionell/) (ab Multi XL; Paket Multi L hat kein SSH Zugang)
+* [Multi-Tarife](https://alfahosting.de/webhosting-professionell/)
 * [Business-Tarife](https://alfahosting.de/business-hosting/)
 
 ## Hinweise
