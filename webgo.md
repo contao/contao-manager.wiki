@@ -5,9 +5,7 @@
 
 ## Unterstützte Pakete
 * [Platin](https://www.webgo.de/gopakete/platin/)
-* [Profi](https://www.webgo.de/webhosting/)
-* [Business](https://www.webgo.de/webhosting/)
-* [Power](https://www.webgo.de/webhosting/)
+* [Profi, Business, Power](https://www.webgo.de/webhosting/)
 * [Managed SSD vServer](https://www.webgo.de/managed-server/managed-ssd-vserver/)
 
 ## Anmerkungen
