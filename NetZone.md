@@ -5,7 +5,4 @@
 
 ## Unterstützte Pakete
 
-* [Economy](https://www.netzone.ch/de/webhosting)
-* [Business](https://www.netzone.ch/de/webhosting)
-* [Enterprise](https://www.netzone.ch/de/webhosting)
-* [Agent](https://www.netzone.ch/de/webhosting)
+* [Economy, Business, Enterprise, Agent](https://www.netzone.ch/de/webhosting)
