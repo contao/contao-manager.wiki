@@ -6,7 +6,7 @@
 
 ## Unterstützte Pakete
 
-* [Uberspace 6/7](https://uberspace.de/)
+* [Uberspace 6, 7](https://uberspace.de/)
 
 ## Anmerkungen
 
