@@ -13,7 +13,7 @@
 
 Damit der Contao Manager verwendet werden kann, muss die PHP-Funktion `proc_open` im [manager.infomaniak.com](https://manager.infomaniak.com/) aktiviert werden.
 
-![PHP Einstellungen](images/infomaniak-php-config.png)
+![PHP Einstellungen](http://najbo.ch/files/infomaniak-php-config.png)
 
 ### Composer Memory
 
@@ -27,4 +27,4 @@ Die Antwort von Infomaniak :
 * [php mit Parameter -d starten](https://www.infomaniak.com/de/support/faq/2156/parameter-fur-php-in-der-kommandozeile-angeben-php-cli)
 * [user.ini adaptieren](https://www.infomaniak.com/de/support/faq/1928/serverkonfiguration-einer-website-bearbeiten-userini-htaccess)
 
-Leider ohne Erfolg ; habe die manager.json versucht zu adaptieren mit -d oder, aber es funktionnierte nicht.
+Leider ohne Erfolg ; habe die manager.json File versucht zu adaptieren mit -d oder, aber es funktionnierte nicht.
