@@ -1,21 +1,21 @@
 # HostEurope
 
 * Webseite: <https://www.hosteurope.de>
-### PHP-Pfade:
-* Managed
-    * `/usr/bin/php{major}.{minor}`
-* Selbst administriert (mit Plesk)
-    * `/opt/plesk/php/{major}.{minor}/bin/php`
+* PHP-Pfade:
+  * `/usr/bin/php{major}.{minor}` (Managed)
+  * `/opt/plesk/php/{major}.{minor}/bin/php` (Selbst administriert)
 
 ## Unterstützte Pakete
+
 ### Managed
+
 * [Webserver (Basic bis Supreme)](https://www.hosteurope.de/WebServer/)
 * [Webserver Dedicated (Basic bis Supreme)](https://www.hosteurope.de/WebServer-Dedicated/)
+
 ### Selbst administriert
+
 * [Virtual Server](https://www.hosteurope.de/Server/Virtual-Server/)
 * [Root Server](https://www.hosteurope.de/Server/Root-Server/)
-
-
 
 ## Nicht unterstützte Pakete
 
