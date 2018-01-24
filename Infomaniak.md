@@ -11,7 +11,7 @@
 
 ### PHP-Einstellungen anpassen
 
-Damit der Contao Manager verwendet werden kann, muss die PHP-Funktion `proc_open` im [manager.infomaniak.com](https://manager.infomaniak.com/) aktiviert werden.
+Damit der Contao Manager verwendet werden kann, muss die PHP-Funktionen `allow_url_fopen`und `proc_open` im [manager.infomaniak.com](https://manager.infomaniak.com/) aktiviert werden.
 
 ![PHP Einstellungen](http://najbo.ch/files/infomaniak-php-config.png)
 
