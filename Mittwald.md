@@ -18,5 +18,5 @@ Mittwald bietet seinen Kunden über den Softwaremanager immer ein aktuelles Cont
 
 Ab Version 1.0.0-beta11 wird Mittwald auch vom Contao Manager automatisch erkannt.
 
-Ab Februar 2018 steht auch Contao Version 4.47 im Softwaremanager via 1-Klick-Installation bereit. Der Contao-Manager wird mit installiert. 
+Ab Februar 2018 steht auch Contao Version 4.4.7 im Softwaremanager via 1-Klick-Installation bereit. Der Contao-Manager wird mit installiert. 
 
