@@ -1,7 +1,7 @@
 # webgo
 
 * Webseite: <https://www.webgo.de/>
-* PHP-Pfad: `/usr/bin/php{major}{minor}`
+* PHP-Pfad: `/usr/bin/php{major}.{minor}`
 
 ## Unterstützte Pakete
 * [Platin](https://www.webgo.de/gopakete/platin/)
