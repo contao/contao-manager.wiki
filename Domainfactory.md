@@ -39,3 +39,15 @@ Wichtig ist bei allen Paketen, dass die intl-Erweiterung aktiviert ist (PHP in d
 Dieser nicht mehr erhältliche Tarif sollte vergleichbar mit "ManagedHosting Medium" und "ManagedHosting Professional" sein, wo Contao angeblich nur über SSH installierbar sein soll. Das Memory-Limit ist 100 MB, die Skriptlaufzeit 30 Sekunden, war von mir in der php.ini aber zuvor auf 180 eingestellt worden.
 
 Das Installieren von weiteren Paketen war im Contao-Manager allerdings nicht möglich. Bei der Installation von jrgregory/m17-sticky-backend-footer gab es die Fehlermeldung "Error: Out of memory (allocated 465575936) (tried to allocate 4096 bytes) in phar://contao45/web/contao-manager.phar.php/vendor/composer/composer/src/Composer/DependencyResolver/RuleSetGenerator.php on 126, mmap() failed: [12] Cannot allocate memory, mmap() failed: [12] Cannot allocate memory, Process terminated with exit code 255, Reason: Unknown error". (Frank Hoppe)
+
+## Einstellungen in der php.ini
+
+Beispiel für PHP 7.71 stable:
+`
+allow_url_fopen = On
+extension_dir = /usr/local/lib/php_modules/7-71STABLE
+extension = "intl.so"
+session.gc_probability = 0
+`
+
+session.gc_probability steht standardmäßig auf 1. Dadurch kommt es im Dev-Modus gelegentlich zu Fehlermeldungen, weil Contao das Temp-Verzeichnis auf dem Server leeren will, was bei Domainfactory verboten ist.
