@@ -1,7 +1,7 @@
 # Timme Hosting
 
 * Webseite: <https://www.timmehosting.de/>
-* PHP-Pfad: `/opt/php-{major}.{minor}/bin/php`
+* PHP-Pfad: `/opt/php-{major}.{minor}.{release}/bin/php`
 
 ## Unterstützte Pakete
 
