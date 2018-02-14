@@ -6,7 +6,7 @@
 ## Unterstützte Pakete
 
 * [Managed Server](https://www.df.eu/de/server-hosting/)
-* [Managed Hosting Pro](https://www.df.eu/fileadmin/media/archive/de/1501/managed-hosting-pro.pdf) - wird nicht mehr angeboten
+* Managed Hosting Pro (wird nicht mehr angeboten)
 
 ## Nur über SSH-Konsole unterstützte Pakete
 
@@ -43,9 +43,12 @@ Das Installieren von weiteren Paketen war im Contao-Manager allerdings nicht mö
 ## Einstellungen in der php.ini
 
 Beispiel für PHP 7.71 stable:
-`allow_url_fopen = On`
-`extension_dir = /usr/local/lib/php_modules/7-71STABLE`
-`extension = "intl.so"`
-`session.gc_probability = 0`
+
+```
+allow_url_fopen = On
+extension_dir = /usr/local/lib/php_modules/7-71STABLE
+extension = "intl.so"
+session.gc_probability = 0
+```
 
 session.gc_probability steht standardmäßig auf 1. Dadurch kommt es im Dev-Modus gelegentlich zu Fehlermeldungen, weil Contao das Temp-Verzeichnis auf dem Server leeren will, was bei Domainfactory verboten ist.
