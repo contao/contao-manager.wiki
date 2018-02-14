@@ -14,4 +14,4 @@ Der Contao Manager funktioniert auch in den Spezialtarifen "GoPaket Gold", "GoPa
 
 GoPaket Platin ab Contao 4.4.6 nicht mehr mit PHP 5.6 möglich, nur noch mit PHP 7.*.
 
-Wenn es zu einer Fehlermeldung wegen openSSL Error kommt einfach beim Service Anrufen. Die müssen am Server was umstellen bzw. die Verbindung manuell aufbauen. Das klappt schnell und gut. (Stichwort Contao + openSSL+ Manager)
+Wenn es zu einer Fehlermeldung wegen OpenSSL kommt einfach beim Service anrufen. Die müssen am Server was umstellen bzw. die Verbindung manuell aufbauen. Das klappt schnell und gut. (Stichwort Contao + OpenSSL+ Manager)
