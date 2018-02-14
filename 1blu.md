@@ -1,7 +1,9 @@
 # 1blu
 
 * Webseite: <https://www.1blu.de/>
-* PHP-Pfad: `/opt/php{major}/bin/php` bzw. `/usr/bin/php{major}{minor}/php{major}`
+* PHP-Pfade:
+  * `/opt/php{major}/bin/php`
+  * `/usr/bin/php{major}{minor}/php{major}`
 
 ## Unterstützte Pakete
 
