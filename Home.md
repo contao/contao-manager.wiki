@@ -42,6 +42,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 
 * [[easyname]]
 * [[World4You]]
+* [[Hoststar]]
 
 # Hilf mit!
 
