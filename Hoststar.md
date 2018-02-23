@@ -1,6 +1,6 @@
 # Hoststar
 
-* Webseite: <https://www.easyname.at/>
+* Webseite: <https://www.hoststar.at/>
 
 ## Anmerkungen
 
