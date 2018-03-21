@@ -14,7 +14,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[goneo]]
 * [[Hetzner]]
 * [[HostEurope]]
-* [[Hosting.de]]
+* [[hosting.de]]
 * [[Hostingwerk]]
 * [[hostNET]]
 * [[Mittwald]]
