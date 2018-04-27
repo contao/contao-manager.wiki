@@ -1,7 +1,7 @@
 # Strato
 
 * Webseite: <https://www.strato.de/>
-* PHP-Pfad: `/usr/bin/php{major}.{minor}`
+* PHP-Pfad: `/opt/RZphp{major}{minor}/bin/php-cli`
 
 ## Anmerkungen
 
