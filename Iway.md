@@ -1,12 +1,12 @@
 # Iway
 
 * Webseite: <https://www.iway.ch/>
-* PHP-Pfad:/usr/bin/php7.1
+* PHP-Pfad: `/usr/bin/php{major}.{minor}`
 
 ## Unterstützte Pakete
 
-* Economy+, Business
+* [Economy+, Business](https://www.iway.ch/unternehmen/hosting/web-hosting/angebote/)
 
 ## Anmerkungen
 
-Das setzen des webroot auf /web muss via Support bestellt werden.
+Das Setzen des DocumentRoot auf das `web/` Verzeichnis muss via Support bestellt werden.
