@@ -35,6 +35,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[Hostfactory]]
 * [[Hostpoint]]
 * [[Infomaniak]]
+* [[Iway]]
 * [[Metanet]]
 * [[Netland]]
 * [[NetZone]]
