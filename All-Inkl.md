@@ -5,7 +5,13 @@
 
 ## Unterstützte Pakete
 
-* [All-Inkl Privat](https://all-inkl.com/webhosting/)
-* [All-Inkl PrivatPlus](https://all-inkl.com/webhosting/)
-* [All-Inkl Premium](https://all-inkl.com/webhosting/)
-* [All-Inkl Business](https://all-inkl.com/webhosting/)
+* [all-inkl Privat](https://all-inkl.com/webhosting/)
+* [all-inkl PrivatPlus](https://all-inkl.com/webhosting/)
+* [all-inkl Premium](https://all-inkl.com/webhosting/)
+* [all-inkl Business](https://all-inkl.com/webhosting/)
+
+## Anmerkungen
+
+### all-inkl Privat
+
+Der Tarif hat nur 64 MB RAM, weswegen der Contao-Manager nach kurzer Zeit die Arbeit verweigert. Nach dem Anlegen einer web/.htaccess mit dem Inhalt "php_value memory_limit 256M" klappte es mit dem Contao-Manager und Contao wurde installiert. Allerdings ließ sich das Install-Tool nicht aufrufen, da die .htaccess nicht überschrieben wurde. Aus der ZIP-Datei von Contao habe ich deshalb die .htaccess auf den Server kopiert und am Anfang die Zeile "php_value memory_limit 256M" hinzugefügt. Danach lief das Install-Tool. Auch die Installation eines weiteren Bundles mit dem Contao-Manager klappte dank der neuen Composer-Cloud (aktiv seit 7.6.18).
