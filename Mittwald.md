@@ -20,3 +20,9 @@ Ab Version 1.0.0-beta11 wird Mittwald auch vom Contao Manager automatisch erkann
 
 Ab Februar 2018 steht Contao 4.4.7 im Softwaremanager via 1-Klick-Installation bereit. Der Contao-Manager wird mit installiert. 
 
+Mit Contao 4.5 auf einem virtuellem Mittwald-Server gibt es derzeit noch Probleme mit der Umschreibung des Seitennamens in den Seitenalias. Grund: veraltete lib-ICU des Hostings.
+Siehe dazu auch: [https://github.com/contao/core-bundle/issues/1352#issuecomment-363071125](https://github.com/contao/core-bundle/issues/1352#issuecomment-363071125). 
+Workaround: Manuelle Anpassung der Seitenaliases.
+
+
+
