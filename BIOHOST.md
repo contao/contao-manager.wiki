@@ -1,4 +1,4 @@
-# BIOHIOST
+# BIOHOST
 
 * Webseite: <https://www.biohost.de/>
 * PHP-Pfad: `/opt/php{major}.{minor}/bin/php`
