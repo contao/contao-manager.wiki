@@ -1,6 +1,7 @@
 # Hoststar
 
 * Webseite: <https://www.hoststar.at/>
+* PHP-Pfad: 
 
 ## Anmerkungen
 
