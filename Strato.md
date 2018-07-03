@@ -10,3 +10,6 @@ Bei Strato fehlt in allen Shared-Hosting-Paketen die `intl`-Extension, die für 
 Ergänzung: Die PHP `intl`-Extension scheint inzwischen verfügbar zu sein (zumindest unter PHP 7.2).
 
 Status 27.06.2018: Contao 4.4.20 ohne Probleme via Contao Manager 1.0.1 und Composer Cloud Resolver unter PowerWeb Basic und PHP Version 7.1.1 installiert.
+
+Hinweis:
+Es empfiehlt sich den Cloud Resolver nicht zu installieren, da es hier in dem Power Web Basic-Paket Probleme gibt.
