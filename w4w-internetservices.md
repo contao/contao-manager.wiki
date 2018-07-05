@@ -3,7 +3,11 @@
 * Webseite: <https://w4w.net/>
 * PHP-Pfad: `/usr/local/php{major}{minor}/bin/php`
 
-Alle web4all-Server
+## Unterstützte Pakete
+
+* Alle web4all-Hostings
+
+## Anmerkungen
 
 Beispele: 
 PHP 5.6: /usr/local/php56/bin/php
