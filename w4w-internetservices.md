@@ -5,10 +5,11 @@
 
 ## Unterstützte Pakete
 
-* Alle web4all-Hostings
+* w4w
+* web4all
 
 ## Anmerkungen
 
-Beispele: 
+Beispeile: 
 * PHP 5.6: /usr/local/php56/bin/php
 * PHP 7.1: /usr/local/php71/bin/php
