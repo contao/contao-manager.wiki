@@ -22,4 +22,18 @@ Ab Februar 2018 steht Contao 4.4.7 im Softwaremanager via 1-Klick-Installation b
 
 Mit Contao 4.5 auf einem virtuellen Mittwald-Server gibt es derzeit noch Probleme mit der Umschreibung des Seitennamens in den Seitenalias. Grund: veraltete lib-ICU des Hostings.
 Siehe dazu auch: [https://github.com/contao/core-bundle/issues/1352](https://github.com/contao/core-bundle/issues/1352). 
-Workaround: Manuelle Anpassung des Seitenalias. Fix: künftige Contao-Version.
+Workaround:
+
+Manuelle Anpassung des Seitenalias oder Erweiterung der `app/config/config.yml`:
+
+```html
+services:
+    contao.slug.generator:
+        class: Ausi\SlugGenerator\SlugGenerator
+        public: true
+        arguments:
+            - { validChars: "0-9a-z", transforms: ['Upper', 'Lower', 'Latn', 'Upper', 'Lower'] }
+```
+Dadurch wird der Alias wieder automatisch generiert, aber mit der Einschränkung, dass z.B. Umlaute durch `-` ersetzt werden.
+
+Beispiel: `Österreichische Bäume` wird zu `sterreichische-b-ume`. Eine manuelle Generierung kann also trotzdem nötig sein.
