@@ -1,10 +1,7 @@
-Webseite: https://www.iwelt.de/
+# iWelt
 
-## PHP-Pfade:
-* `/opt/phpfarm/inst/php-5.3.10/bin/php-cgi`
-* `/opt/phpfarm/inst/php-5.4.35/bin/php-cgi`
-* `/opt/phpfarm/inst/php-5.6.3/bin/php-cgi`
-* `/opt/phpfarm/inst/php-7.0.20/bin/php-cgi`
+* Webseite: <https://www.iwelt.de/>
+* PHP-Pfad: `/opt/phpfarm/inst/php-{major}.{minor}/bin/php-cgi`
 
 ## Unterstützte Pakete
 
