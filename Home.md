@@ -18,6 +18,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[hosting.de]]
 * [[Hostingwerk]]
 * [[hostNET]]
+* [[iWelt]]
 * [[Mittwald]]
 * [[netcup]]
 * [[nodeeps]]
