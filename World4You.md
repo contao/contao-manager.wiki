@@ -1,7 +1,7 @@
 # World4You
 
 * Webseite: <https://www.world4you.com/>
-* PHP-Pfad: `/usr/bin/php{major}`
+* PHP-Pfad: `/usr/bin/php{major}{minor}`
 
 ## Unterstützte Pakete
 
@@ -12,3 +12,5 @@
 
 Auf Wunsch können die Serverlimits (I/O-Wert, Memory Limit) durch den Support entsprechend angepasst werden.
 Weiters wird empfohlen, den RAM auf 2 GB anzupassen. Dies wird auch durch den Support durchgeführt.
+
+Der CLI Pfad für PHP 7.0 lautet `/usr/bin/php7`, nicht `/usr/bin/php70`.
