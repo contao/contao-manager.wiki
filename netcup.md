@@ -2,6 +2,8 @@
 
 * Webseite: <https://www.netcup.de/>
 * PHP-Pfad: `/usr/local/php{major}{minor}/bin/php`
+* PHP: 7.2
+* open_basedir: `{WEBSPACEROOT}{/}{:}{TMP}{/}{:}{/}var{/}lib{/}php5{/}sessions`
 
 ## Unterstützte Pakete
 
