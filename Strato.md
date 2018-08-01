@@ -12,4 +12,4 @@ Ergänzung: Die PHP `intl`-Extension scheint inzwischen verfügbar zu sein (zumi
 Status 27.06.2018: Contao 4.4.20 ohne Probleme via Contao Manager 1.0.1 und Composer Cloud Resolver unter PowerWeb Basic und PHP Version 7.1.1 installiert.
 
 Hinweis:
-Es empfiehlt sich den Cloud Resolver nicht zu installieren, da es hier in dem Power Web Basic-Paket Probleme gibt.
+Es empfiehlt sich den Cloud Resolver nicht zu installieren, da es hier in dem Power Web Basic-Paket Probleme gibt. Außerdem ist es wichtig, die Composer.lock zusammen mit dem Befehl: `php composer.phar install --ignore-platform-reqs` statt `php composer.phar install` zu installieren.
