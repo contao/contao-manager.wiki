@@ -5,7 +5,7 @@
 
 ## Unterstützte Pakete
 
-Alle [Shared-](https://www.aditsystems.de/webhosting_tarife.php) und [Managed-Hostings](https://www.aditsystems.de/mhosting_tarife.php)
+Alle Tarife im [Shared-](https://www.aditsystems.de/webhosting_tarife.php) und [Managed-Hosting](https://www.aditsystems.de/mhosting_tarife.php)
 
 
 
