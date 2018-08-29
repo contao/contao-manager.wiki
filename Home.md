@@ -30,6 +30,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[Uberspace]]
 * [[webgo]]
 * [[WebhostOne]]
+* [[wint.global]]
 * [[w4w internetservices]]
 
 ## Schweiz
