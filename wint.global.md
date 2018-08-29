@@ -1,7 +1,7 @@
 # wint.global
 
 * Webseite: <https://wint.global>
-* PHP-Pfad: `/opt/plesk/php/{major}{minor}/bin/php`
+* PHP-Pfad: `/opt/plesk/php/{major}.{minor}/bin/php`
 
 ## Unterstützte Pakete
 
