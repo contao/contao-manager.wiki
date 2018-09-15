@@ -9,4 +9,4 @@
 * [Power-App](https://www.webhostone.de/webspace.html)
 
 ## Anmerkungen
-Die RAM-Power des Pakets "Single-App" reicht für Operationen via Contao Manager bzw. Composer leider nicht mehr aus.
+Die RAM-Power des Pakets "Single-App" reicht für Operationen via Contao Manager (ohne Cloud Resolver) bzw. Composer leider nicht mehr aus.
