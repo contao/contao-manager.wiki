@@ -1,6 +1,8 @@
-Webseite: https://lahno-webhosting.de
-* PHP-Pfade:
-   * /opt/plesk/php/7.2/bin/php
+# Lahno Webhosting
 
-# Unterstützte Pakete
-Privat S, M, L
+* Webseite: <https://lahno-webhosting.de/>
+* PHP-Pfad: `/opt/plesk/php/{major}.{minor}/bin/php`
+
+## Unterstützte Pakete
+
+* [Privat S, M, L](https://lahno-webhosting.de/webspace-privat-tarife.html)
