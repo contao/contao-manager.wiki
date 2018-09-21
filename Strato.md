@@ -1,7 +1,8 @@
 # Strato
 
 * Webseite: <https://www.strato.de/>
-* PHP-Pfad: `/opt/RZphp{major}{minor}/bin/php-cli`
+* PHP-Pfad: `/opt/RZphp{major}{minor}/bin/php-cli` (Shared Hosting)
+* PHP-Pfad: `/usr/bin/php{major}{minor}` (Managed Server)
 
 ## Anmerkungen
 
