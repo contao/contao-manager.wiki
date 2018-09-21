@@ -3,4 +3,4 @@ Webseite: https://lahno-webhosting.de
  * /opt/plesk/php/7.2/bin/php
 
 # Unterstützte Pakete
-Privat S, L, M
+Privat S, M, L
