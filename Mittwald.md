@@ -23,6 +23,8 @@ Ab Februar 2018 steht Contao 4.4.7 im Softwaremanager via 1-Klick-Installation b
 Mit Contao 4.5 auf einem virtuellen Mittwald-Server (und Managed Server) gibt es derzeit noch Probleme mit der Umschreibung des Seitennamens in den Seitenalias. Grund: veraltete lib-ICU des Hostings.
 Siehe dazu auch: [https://github.com/contao/core-bundle/issues/1352](https://github.com/contao/core-bundle/issues/1352). 
 
+Mit der aktuellen Version 1.0.2 von ausi/slug-generator sollte das Problem behoben sein und der nachfolgende Workaround ist nicht mehr nötig.
+
 Workaround:
 
 Manuelle Anpassung des Seitenalias oder Erweiterung der `app/config/config.yml`:
