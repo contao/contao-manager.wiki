@@ -1,4 +1,8 @@
-Webseite: https://www.abaton.at/<br>
-PHP-Pfad: /opt/plesk/php/{major}.{minor}/bin/php
+# abaton
 
-läuft!
+* Webseite: <https://www.abaton.at/>
+* PHP-Pfad: `/opt/plesk/php/{major}.{minor}/bin/php`
+
+## Unterstützte Pakete
+
+* [CMS Hosting](https://www.abaton.at/hosting/cms-hosting/)
