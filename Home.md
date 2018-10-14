@@ -50,6 +50,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 
 ## Österreich
 
+* [[abaton]]
 * [[easyname]]
 * [[Hoststar]]
 * [[World4You]]
