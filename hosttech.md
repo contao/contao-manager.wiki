@@ -3,7 +3,7 @@
 * Webseite: <https://www.hosttech.at/>
 * PHP-Pfad: `/opt/plesk/php/{major}.{minor}/bin/php`
 
-## Unterstütze Pakete
+## Unterstützte Pakete
 
 * [easyhosting](https://www.hosttech.at/webhosting/easy)
 * [premiumhosting](https://www.hosttech.at/webhosting/premium)
