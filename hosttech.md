@@ -1,7 +1,7 @@
 # hosttech
 
 * Webseite: <https://www.hosttech.at/>
-* PHP-Pfad: /opt/plesk/php/{version}/bin/php
+* PHP-Pfad: /opt/plesk/php/{major}.{minor}/bin/php
 
 ## Unterstütze Pakete
 
