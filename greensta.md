@@ -1,4 +1,4 @@
-# Greensta
+# Greensta Öko Webhosting
 
 * Webseite: [https://ssl.greensta.de/](https://ssl.greensta.de/)
 * PHP-Pfad: `/opt/phpbrew/php/php-{major}.{minor}/bin/php`
