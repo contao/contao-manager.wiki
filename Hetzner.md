@@ -20,3 +20,5 @@ AddType application/x-httpd-php71 .php
 Das PHP Memory-Limit von 384 MB (Konsole und Web) darf nicht überschritten werden, was bei größeren Paketen und Abhängigkeitsprüfungen zu Problemen führt.
 
 Kleinere Pakete sind insbesondere wegen Memory Limit und fehlendem SSH-Zugang (für den Notfall) nicht geeignet.
+
+Stand 24.10.2018: Dank Composer Cloud Resolver ist ein Contao 4 selbst in einem "Level 4" lauffähig. Dazu habe ich ein kleines Contao 4 Projekt aufgesetzt. Läuft alles ohne Probleme.
