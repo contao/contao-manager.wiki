@@ -14,3 +14,5 @@ Der Contao Manager funktioniert auch mit den alten Tarifen "WebExpert M" und "We
 Im **netcup Webhosting Control Panel (WCP)** muss in den **PHP-Einstellungen** der betreffenden Domain ggf. die folgende Einstellung gemacht werden, damit der Contao Manager das für den Betrieb der Applikation notwendige Verzeichnis `contao-manager/` im Contao Rootverzeichnis erstellen kann:
 
 **open_basedir**: `{WEBSPACEROOT}{/}{:}{TMP}{/}{:}{/}var{/}lib{/}php5{/}sessions`
+
+Damit die Funktion `proc_open`zur Verfügung steht, muss in den PHP-Einstellungen das Feld **disable_functions** leer sein.
