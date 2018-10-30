@@ -15,4 +15,4 @@ Im **netcup Webhosting Control Panel (WCP)** muss in den **PHP-Einstellungen** d
 
 **open_basedir**: `{WEBSPACEROOT}{/}{:}{TMP}{/}{:}{/}var{/}lib{/}php5{/}sessions`
 
-Damit die Funktion `proc_open`zur Verfügung steht, muss in den PHP-Einstellungen das Feld **disable_functions** leer sein.
+Damit die Funktion `proc_open` zur Verfügung steht, muss in den PHP-Einstellungen das Feld **disable_functions** leer sein.
