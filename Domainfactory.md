@@ -32,6 +32,8 @@ Wichtig ist bei allen Paketen, dass die intl-Erweiterung aktiviert ist (PHP in d
 
 19.11.2017: Ich habe den Tarif "ManagedHosting Professional" und hatte keine Probleme, den Contao-Manager und in der Folge Contao 4.4.x zu installieren. Dazu habe ich den Contao-Manager per FTP ins Verzeichnis "web" hochgeladen und via Browser aufgerufen. Bei den vorbereitenden Arbeiten wie MySQL-Datenbank einrichten und Subdomain anlegen, habe ich für die Domain PHP-Version 7.1 (Standard/Stable) gewählt und im PHPini-Editor die Erweiterung "intl" aktiviert. Probleme hatte ich anschließend bei dem Versuch, über den Contao-Manager eine Erweiterung zu installieren; hier reichen die 100 MB RAM des Tarifs nicht aus. (Anke)
 
+19.11.2018: Kann ich bestätigen, ich habe im Tarif "ManagedHosting Professional" keine Probleme mit der Installation von Contao 4, mit der Composer-Cloud lassen sich auch Erweiterungen gut installieren. (Birgit Riese)
+
 ### Tarif "Managed Hosting Pro" (wird nicht mehr angeboten)
 
 10.02.2018: Die Installation von Contao 4.5 lief mit dem Contao-Manager 1.0.0 beta 13 fast störungsfrei durch. Ich mußte lediglich ein paarmal die php.ini von PHP 7.1.10 (Latest, Standard) bearbeiten. So war die intl-Erweiterung einzutragen, sowie der Pfad dorthin. Ebenso mußte allow_url_open auf on gestellt werden. Der Server wurde erst nach Auswahl von Domainfactory erkannt.
@@ -39,6 +41,10 @@ Wichtig ist bei allen Paketen, dass die intl-Erweiterung aktiviert ist (PHP in d
 Dieser nicht mehr erhältliche Tarif sollte vergleichbar mit "ManagedHosting Medium" und "ManagedHosting Professional" sein, wo Contao angeblich nur über SSH installierbar sein soll. Das Memory-Limit ist 100 MB, die Skriptlaufzeit 30 Sekunden, war von mir in der php.ini aber zuvor auf 180 eingestellt worden.
 
 Das Installieren von weiteren Paketen war im Contao-Manager allerdings nicht möglich. Bei der Installation von jrgregory/m17-sticky-backend-footer gab es die Fehlermeldung "Error: Out of memory (allocated 465575936) (tried to allocate 4096 bytes) in phar://contao45/web/contao-manager.phar.php/vendor/composer/composer/src/Composer/DependencyResolver/RuleSetGenerator.php on 126, mmap() failed: [12] Cannot allocate memory, mmap() failed: [12] Cannot allocate memory, Process terminated with exit code 255, Reason: Unknown error". (Frank Hoppe)
+
+### Tarif "ManagedHosting Medium"
+
+19.11.2018 Ich konnte bis jetzt in einigen Paketen mit diesem Tarif Contao über den Manager installieren - der Support hat mir geraten, in der php.ini das Memory-Limit auf die in diesem Tarif erlaubten 128 MB anzuheben. Damit hat es dann einwandfrei geklappt. Mit der Composer-Cloud lassen sich dann auch Erweiterungen problemlos installieren. (Birgit Riese)
 
 ## Einstellungen in der php.ini
 
