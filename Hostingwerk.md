@@ -24,7 +24,7 @@ Im nachfolgenden Fenster kann der neue Pfad eingegeben werden.
 
 ### Tarif Hosting All-In
 
-16.11.2018 Grundsätzlich läuft der Contao Manager. Allerdings treten sowohl mit dem Cloud Resolver als auch ohne immer Fehler Fehler auf, da Prozesse vorzeitig beendet werden.
+16.11.2018 Grundsätzlich läuft der Contao Manager. Allerdings treten sowohl mit dem Cloud Resolver als auch ohne immer wieder Fehler auf, da Prozesse vorzeitig beendet werden.
 
 Der Contao Manager funktioniert unter PHP 5.6 nicht ohne den Cloud Resolver. Die Aktivierung von PHP 7.x wird zusätzlich erschwert, da dieser nur pro Hosting und nicht pro Domain eingestellt werden kann. Ein Update auf PHP 7.x auf einer Subdomain geht daher nicht.
 
