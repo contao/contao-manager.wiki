@@ -19,7 +19,7 @@ Damit die Funktion `proc_open` zur Verfügung steht, muss in den PHP-Einstellung
 
 ### Memory Limit
 
-Falls das Memory Limit für das Auflösen der Paketabhängigkeiten (oder andere speicherintensive Composer-Operationen) nicht ausreichen sollte, kann das Limit über den Parameter `-d memory_limit=…` explizit festgelegt werden, z. B.
+Falls das Memory Limit für das Auflösen der Paketabhängigkeiten (oder andere speicherintensive Composer-Operationen) nicht ausreichen sollte, kann das Limit über den zusätzlichen CLI Parameter `-d memory_limit=…` explizit festgelegt werden, z. B.
 
 ```
 /usr/local/php72/bin/php -d memory_limit=4G composer.phar update
