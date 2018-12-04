@@ -24,3 +24,7 @@ Falls das Memory Limit für das Auflösen der Paketabhängigkeiten (oder andere 
 ```
 /usr/local/php72/bin/php -d memory_limit=4G composer.phar update
 ```
+bzw.
+```
+/usr/local/php72/bin/php -d memory_limit=4G web/contao-manager.phar.php composer update
+```
