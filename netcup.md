@@ -16,3 +16,11 @@ Im **netcup Webhosting Control Panel (WCP)** muss in den **PHP-Einstellungen** d
 **open_basedir**: `{WEBSPACEROOT}{/}{:}{TMP}{/}{:}{/}var{/}lib{/}php5{/}sessions`
 
 Damit die Funktion `proc_open` zur Verfügung steht, muss in den PHP-Einstellungen das Feld **disable_functions** leer sein.
+
+### Memory Limit
+
+Falls das Memory Limit für das Auflösen der Paketabhängigkeiten (oder andere speicherintensive Composer-Operationen) nicht ausreichen sollte, kann das Limit über den Parameter `-d memory_limit=…` explizit festgelegt werden, z. B.
+
+```
+/usr/local/php72/bin/php -d memory_limit=4G composer.phar update
+```
