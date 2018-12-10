@@ -28,6 +28,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[nodeeps]]
 * [[Serverprofis]]
 * [[Strato]]
+* [[tandao]]
 * [[Timme Hosting]]
 * [[Tobias Bauer IT- und Funkdienstleistungen]]
 * [[Uberspace]]
@@ -35,7 +36,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[WebhostOne]]
 * [[wint.global]]
 * [[w4w internetservices]]
-* [[tandao]]
+
 ## Schweiz
 
 * [[cyon]]
