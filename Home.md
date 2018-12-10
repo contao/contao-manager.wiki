@@ -35,7 +35,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[WebhostOne]]
 * [[wint.global]]
 * [[w4w internetservices]]
-
+* [[tandao]]
 ## Schweiz
 
 * [[cyon]]
