@@ -1,7 +1,7 @@
 # tandao
 
 * Webseite: <https://www.tandao.de/>
-* PHP-Pfad: `php{major}.{minor}`
+* PHP-Pfad: `/usr/bin/php{major}.{minor}`
 
 ## Unterstützte Pakete
 
@@ -9,4 +9,4 @@
 
 ## Anmerkungen
 
-Der Contao Manager funktioniert in allen Tarifen, aktuell getestet nur mit PHP 7.2.
+Der Contao Manager funktioniert in allen Tarifen
