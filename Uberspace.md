@@ -21,5 +21,5 @@ php -d memory_limit=-1 composer update
 ```
 bzw.
 ```
-/php -d memory_limit=-1 web/contao-manager.phar.php composer update
+php -d memory_limit=-1 web/contao-manager.phar.php composer update
 ```
