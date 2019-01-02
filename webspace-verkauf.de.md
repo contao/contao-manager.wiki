@@ -6,6 +6,6 @@
 * Derzeit ist kein Paket für Contao 4.x vorgesehen
 
 ## Anmerkungen
-* kein auf der Homepage beworbenes Paket verfügt über SSH Zugang
+* von den auf der Homepage beworbenen Paketen verfügt keines über SSH Zugang
 * der Contao-Manager bricht mit der bekannten Fehlermeldung "zu wenig RAM" ab
 * Support kennt Schwierigkeiten mit Contao
