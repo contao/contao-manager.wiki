@@ -1,7 +1,7 @@
 # webkeeper
 
 * Webseite: <https://www.webkeeper.ch/>
-* PHP-Pfad: `/opt/plesk/php/{major}{minor}/bin/php`
+* PHP-Pfad: `/opt/php{major}{minor}/bin/php`
 
 ## Unterstützte Pakete
 
