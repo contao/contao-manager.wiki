@@ -1,4 +1,4 @@
-# dmsolutions
+# DM Solutions
 
 * Webseite: <https://www.dmsolutions.de/>
 * PHP-Pfad: `/opt/plesk/php/{major}.{minor}/bin/php`
