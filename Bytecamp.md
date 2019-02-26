@@ -1,3 +1,4 @@
 # Bytecamp
 
-* Website: www.bytecamp.net
+* Webseite: https://www.bytecamp.net
+* PHP-Version wird über ein `.htaccess`-File konfiguriert, wie in der [FAQ](https://www.bytecamp.net/de/faq/php.html) beschrieben.
