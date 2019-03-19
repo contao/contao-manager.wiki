@@ -22,7 +22,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[Hostingwerk]]
 * [[hostNET]]
 * [[iWelt]]
-* [[jWeiland.net]]
+* [[jweiland.net]]
 * [[Lahno Webhosting]]
 * [[manitu]]
 * [[Mittwald]]
