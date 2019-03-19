@@ -17,6 +17,9 @@ No cloud resolving necessary so far
 
 PHP 7.2 (extended)
 
+Server configuration
+* Individual configuration, PHP-Binary in /usr/local/bin/php7.2.3-cli
+
 MySQL
 * Server Version: 5.6.19
 * MySQL-Client-Version: 5.0.45
