@@ -17,6 +17,6 @@
 
 Status 17.11.2018: Contao 4.6.8 kann bei 1&1 Webhosting sauber installiert werden mit dem Contao Manager inkl. Erweiterungen. Es ist PHP 7.2 bei 1&1 eingestellt. Es wird die Cloud-Funktion vom Contao Manager für Composer Abhängigkeitsprüfungen genutzt. Ohne die Cloud Funktion geht es nicht.
 
-24.03.2019: Hab gerade 2x Contao 4.4 bei 1&1 IONIS installiert.
+24.03.2019: Hab gerade 2x Contao 4.4 bei 1&1 IONOS installiert.
 Tarife: Homepage Business und Tarif Website 5.0
-Einzig ist mir aufgefallen, dass die Konfiguration nicht automatisch erkannt wurde. Ich hab dann 1&1 gewählt. Wobei der Anbieter jetzt 1und1 IONIS heißt. - CF
+Einzig ist mir aufgefallen, dass die Konfiguration nicht automatisch erkannt wurde. Ich hab dann 1&1 gewählt. Wobei der Anbieter jetzt 1&1 IONOS heißt. - CF
