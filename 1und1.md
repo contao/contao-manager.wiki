@@ -16,3 +16,8 @@
 23.08.2018: Eine Contao 4.4 Installation über Contao Manager mit Composer Cloud Resolver verlief im 1&1 Dual Starter-Paket (veraltet) mit PHP 7.2.8 ohne Probleme. Auch ein Paket (terminal42/contao-easy_themes) konnte mit Contao Manager testweise installiert werden. Laut Support wird sogar für die kleinsten Pakete mind. 2,5 GB RAM zur Verfügung gestellt. Die Situation wird weiter beobachtet.
 
 Status 17.11.2018: Contao 4.6.8 kann bei 1&1 Webhosting sauber installiert werden mit dem Contao Manager inkl. Erweiterungen. Es ist PHP 7.2 bei 1&1 eingestellt. Es wird die Cloud-Funktion vom Contao Manager für Composer Abhängigkeitsprüfungen genutzt. Ohne die Cloud Funktion geht es nicht.
+
+24.03.2019: Hab gerade 2x Contao 4.4 bei 1&1 IONIS installiert.
+Tarife: Homepage Business und Tarif Website 5.0
+
+Einzig was mir aufgefallen ist, dass die Konfiguration nicht automatisch erkannt wurde. Ich hab dann 1&1 gewählt. Wobei der Anbieter jetzt 1und1 IONIS heißt. - CF
