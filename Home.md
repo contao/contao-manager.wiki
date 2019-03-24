@@ -5,7 +5,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 ## Deutschland
 
 * [[1blu]]
-* [[1und1]]
+* [[1und1 IONOS]]
 * [[ADITSYSTEMS]]
 * [[Alfahosting]]
 * [[All-Inkl]]
