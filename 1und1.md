@@ -19,5 +19,4 @@ Status 17.11.2018: Contao 4.6.8 kann bei 1&1 Webhosting sauber installiert werde
 
 24.03.2019: Hab gerade 2x Contao 4.4 bei 1&1 IONIS installiert.
 Tarife: Homepage Business und Tarif Website 5.0
-
-Einzig was mir aufgefallen ist, dass die Konfiguration nicht automatisch erkannt wurde. Ich hab dann 1&1 gewählt. Wobei der Anbieter jetzt 1und1 IONIS heißt. - CF
+Einzig ist mir aufgefallen, dass die Konfiguration nicht automatisch erkannt wurde. Ich hab dann 1&1 gewählt. Wobei der Anbieter jetzt 1und1 IONIS heißt. - CF
