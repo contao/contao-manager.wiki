@@ -1,2 +1,2 @@
-Website:
-https://www.profihost.com/
+* Webseite: <https://profihos.com/>
+* PHP-Pfad: `/usr/bin/php{major}.{minor}`
