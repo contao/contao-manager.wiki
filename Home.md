@@ -28,6 +28,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[Mittwald]]
 * [[netcup]]
 * [[nodeeps]]
+* [[profihost]]
 * [[Serverprofis]]
 * [[Strato]]
 * [[tandao]]
