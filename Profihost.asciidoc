@@ -1,0 +1,8 @@
+# Profihost
+
+* Webseite: <https://www.profihost.com/>
+* PHP-Pfad: `/usr/bin/php{major}.{minor}`
+
+## Unterstützte Pakete
+
+* [Managed Hosting](https://www.profihost.com/managed-hosting)

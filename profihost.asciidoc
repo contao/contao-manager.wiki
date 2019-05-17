@@ -1,2 +1,0 @@
-* Webseite: <https://profihos.com/>
-* PHP-Pfad: `/usr/bin/php{major}.{minor}`
