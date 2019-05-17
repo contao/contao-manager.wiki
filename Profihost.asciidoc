@@ -5,4 +5,4 @@
 
 ## Unterstützte Pakete
 
-* [Managed Hosting](https://www.profihost.com/managed-hosting)
+* https://www.profihost.com/managed-hosting[Managed Hosting]
