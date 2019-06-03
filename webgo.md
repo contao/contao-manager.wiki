@@ -6,8 +6,8 @@
 ## Unterstützte Pakete
 * [Platin](https://www.webgo.de/gopakete/platin/)
 * [Profi, Business, Power](https://www.webgo.de/webhosting/)
-* [SSD-Pro](https://premium.webgo.de/partnerdoor.php?partnerid=ms007&bannerid=173)
-* [SSD-Silver](https://premium.webgo.de/partnerdoor.php?partnerid=ms007&bannerid=175)
+* [SSD-Pro](https://www.webgo.de/ssd-cms/pro/)
+* [SSD-Silver](https://www.webgo.de/ssd-gopakete/silver/)
 * [Managed SSD vServer](https://www.webgo.de/managed-server/managed-ssd-vserver/)
 
 ## Anmerkungen
