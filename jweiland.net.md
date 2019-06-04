@@ -1,7 +1,7 @@
 # jweiland.net
 
 * Webseite: <https://jweiland.net/>
-* PHP-Pfad: `/usr/local/bin/php{major}.{minor}-cli`
+* PHP-Pfad: `/usr/local/bin/php{major}.{minor}.{release}-cli`
 
 ## Unterstützte Pakete
 
