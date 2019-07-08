@@ -32,6 +32,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[nodeeps]]
 * [[Profihost]]
 * [[Serverprofis]]
+* [[SPIEGLHOF media]]
 * [[Strato]]
 * [[tandao]]
 * [[Timme Hosting]]
