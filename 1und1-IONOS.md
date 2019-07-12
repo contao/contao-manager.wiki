@@ -8,6 +8,7 @@
 * [Business](https://www.ionos.de/hosting/webhosting)
 
 ## Erfahrungen
+17.07.2017: Möchte man unter Contao 4.4 app_dev verwenden, so muss man die die app_dev.php aus dem Branch 4.5 (https://github.com/contao/manager-bundle/blob/4.5/src/Resources/skeleton/web/app_dev.php) in seine Installation unter /web installieren - ggf. in app_dev1und1.php umbenennen, damit die Datei bei einem Update nicht überschrieben wird.
 
 05.12.2017: Eine Kundenwebseite konnte auf einem 1&1 "Unlimited Plus"-Paket nicht mit Contao 4 realisiert werden. Die Speicherbeschränkung führte dazu, dass der Composer beim Installieren abgebrochen hat. An die Installation von Erweiterungen war nicht zu denken. Es gibt zwar einen umständlichen Workaround, welcher auch im Community-Forum beschrieben ist. Dieser setzt jedoch voraus, dass eine lokale Installation vorhanden ist. Für die spätere Übergabe an den Kunden war dies nicht praktikabel. Die Realisierung wurde dann mit Contao 3.5 durchgeführt.
 
