@@ -38,6 +38,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[Timme Hosting]]
 * [[Tobias Bauer IT- und Funkdienstleistungen]]
 * [[Uberspace]]
+* [[UD Media]]
 * [[webgo]]
 * [[WebhostOne]]
 * [[wint.global]]
