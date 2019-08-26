@@ -1,2 +1,4 @@
-* Website: https://www.artfiles.de
-* PHP-Path: `/usr/local/php-{Major}.{Minor}/bin/php `
+# Artfiles
+
+* Webseite: <https://www.artfiles.de/>
+* PHP-Pfad: `/usr/local/php-{major}.{minor}/bin/php`
