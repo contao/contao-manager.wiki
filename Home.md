@@ -9,6 +9,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[ADITSYSTEMS]]
 * [[Alfahosting]]
 * [[All-Inkl]]
+* [[Artfiles]]
 * [[BIOHOST]]
 * [[bytecamp]]
 * [[Celeros]]
