@@ -6,11 +6,12 @@
 ## Unterstützte Pakete
 
 * [NGINX Startup S](https://bestellen.webhosting-franken.de/bestellen/nginx-startup-s-2/)
+Vermutlich werden auch alle größeren Pakete unterstützt (ungetestet).
 
 ## Anmerkungen
 
 Ich konnte bisher im kleinsten Paket Contao 4.4., 4.7 und 4.8 erfolgreich einsetzen. Es läuft alles ohne Fehler. Ich konnte problemlos Pakete installieren.
-Die Konfiguration des Host ist jedoch etwas anspruchsvoll und nichts für Laien. Man sollte daher etwas Zeit mitbringen, um alle Einstellmöglichkeiten richtig zu konfigurieren.
+Die Konfiguration des Host ist jedoch etwas anspruchsvoll und nichts für Laien. Man sollte daher etwas Zeit mitbringen, um alle Einstellmöglichkeiten von nginx/Apache  richtig zu konfigurieren.
 
 ## FCGI / Proxy Cache Setup
 ```
