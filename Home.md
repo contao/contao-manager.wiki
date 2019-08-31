@@ -43,6 +43,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[UD Media]]
 * [[webgo]]
 * [[WebhostOne]]
+* [[Webhosting Franken]]
 * [[wint.global]]
 * [[w4w internetservices]]
 
