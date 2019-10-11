@@ -42,5 +42,6 @@ Info des HostEurope-Supports per E-Mail vom 03.08.2017:
 
 _Anmerkung:_ Nur weil der Contao Manager nicht funktioniert, heißt das nicht, dass man nicht Contao 4.4+ benutzen kann.
 
-
+10.10.2019
+Contao 4.8 mit Contao-Manager über Composer-Cloud läuft ohne Probleme auf Host Europes Managed Server.
 
