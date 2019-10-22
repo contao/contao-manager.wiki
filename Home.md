@@ -33,6 +33,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[netcup]]
 * [[nodeeps]]
 * [[Profihost]]
+* [[schwarzkünstler]]
 * [[Serverprofis]]
 * [[SPIEGLHOF media]]
 * [[Strato]]
