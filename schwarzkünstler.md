@@ -1,6 +1,6 @@
 # schwarzkünstler
 
-* Webseite: [schwarzkuenstler.com](https://www.schwarzkuenstler.com) /
+* Webseite: <https://www.schwarzkuenstler.com/>
 * PHP-Pfad: `/opt/plesk/php/{major}.{minor}/bin/php`
 
 ## Unterstützte Pakete
@@ -9,4 +9,4 @@
 
 
 ## Anmerkungen
-Die PHP-Version und SSL-Einstellungen (Lets Engrypt) können direkt im PLESK vorgenommen werden.
+Die PHP-Version und SSL-Einstellungen (Let's Encrypt) können direkt im PLESK vorgenommen werden.
