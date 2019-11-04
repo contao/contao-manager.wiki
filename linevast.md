@@ -10,10 +10,10 @@
 ## Anmerkungen
 
 Zu schaffende Voraussetzungen:
-1. Lege ein Verzeichnis web unterhalb von public_html an.
-2. Bitte linevast, den Document Root auf das Verzeichnis web zu legen.
-3. Kopiere den Contao-Check und die `contao-manager.phar.php` in das Verzeichnis web.
-4. Contao wird dann durch den Contao-Manager eine Ebene über web installiert.
+1. Lege ein Verzeichnis 'web' unterhalb von 'public_html' an.
+2. Bitte linevast, den Document Root auf das Verzeichnis 'web' zu legen.
+3. Kopiere den Contao-Check und die `contao-manager.phar.php` in das Verzeichnis 'web'.
+4. Contao wird dann durch den Contao-Manager eine Ebene über 'web' installiert.
 
 PHP ist wählbar von 4.4 bis 7.3.
 
