@@ -19,3 +19,16 @@ Es empfiehlt sich den Cloud Resolver nicht zu installieren, da es hier in dem Po
 
 Status 17.11.2018: Contao 4.6.8 kann bei Strato Webhosting Paket "PowerWeb-Paket S" sauber installiert werden mit dem Contao Manager inkl. Erweiterungen. Es ist PHP 7.2 bei Strato eingestellt. Es wird die Cloud-Funktion vom Contao Manager für Composer Abhängigkeitsprüfungen genutzt. Ohne die Cloud Funktion geht es nicht.
 Für FTP-Zugriff auf Strato Webhosting mit dem FileZilla sollten die in dem Link: https://blog.julius-cordes.de/2016/01/strato-und-sftp/ beschriebennen Einstellungen genommen werden, damit FileZilla alle Dateien inkl. Symlinks sauber anzeigt und alle Dateien und Verzeichnisse, auch mit Sonderzeichen etc. sauber kopiert, gelöscht etc. werden können.
+
+Status 22.11.2019: Mit aktiviertem "PHP Boost" keine Installation von Drittanbieter-Erweiterungen möglich!
+Im Strato-Paket "PowerWeb Starter", mit PHP 7.2 ist das "Contao 4 manager bundle" in Version 4.4.45 installierbar.
+Bei der Installation von Drittanbieter-Erweiterungen kann es jedoch zu Problemen kommen, wobei der Hintergrundprozess unerwartet beendet wird. 
+Nach Deaktivieren des Strato PHP Boost lassen sich auch Drittanbieter-Erweiterungen installieren. (Im betreffenden Projekt wurden z.B. 10 Erweiterungen gleichzeitig installiert.)
+PHP Boost deaktivieren:
+Strato Kunden-Login > Datenbanken und Webspace > PHP-Version einstellen
+"PHP Boost
+PHP Boost aktiviert einen Code Cache, mit dem Ihre PHP-Scripte bis zu 100% schneller ausgeführt werden.
+Bei aktiviertem PHP Boost wird nur noch die php.ini in Ihrem Hauptverzeichnis berücksichtigt. Deren Direktiven gelten auch für Unterverzeichnisse."
+alt: Aktiviert
+neu: Deaktiviert
+-> Speichern
