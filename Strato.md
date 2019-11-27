@@ -28,3 +28,7 @@ PHP BOOST DEAKTIVIEREN:
 Strato Kunden-Login > Datenbanken und Webspace > PHP-Version einstellen  
 "PHP Boost aktiviert einen Code Cache, mit dem Ihre PHP-Scripte bis zu 100% schneller ausgeführt werden.
 Bei aktiviertem PHP Boost wird nur noch die php.ini in Ihrem Hauptverzeichnis berücksichtigt. Deren Direktiven gelten auch für Unterverzeichnisse."
+
+Status 23.11.2019: Website nach "Pakete aktualisieren" nicht mehr erreichbar (HTTP ERROR 500)!  
+Im Strato-Paket "PowerWeb Starter", mit PHP 7.2 sind das "Contao 4 manager bundle" (Version 4.4.39) sowie 10 Drittanbieter-Erweiterungen nicht aktualisierbar. Der "Testlauf" ist zwar erfolgreich, bei der tatsächlichen Paketaktualisierung wird der Hintergrundprozess jedoch unerwartet beendet. Es kommt der Contao-Manager-Dialog "Systemwiederherstellung". Eine "automatische Reparatur" schlägt fehl. Anstelle zu versuchen, die Installation im abgesicherten Modus von Hand zu reparieren, wurde die Website mittels "STRATO BackupControl" wiederhergestellt.  
+"Pakete aktualisieren" funktioniert weder mit aktiviertem noch mit deaktiviertem Strato PHP Boost.
