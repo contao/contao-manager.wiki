@@ -18,3 +18,8 @@ Zu schaffende Voraussetzungen:
 PHP ist wählbar von 4.4 bis 7.3.
 
 DB ist MariaDB 10.3.18.
+
+Für subdomains gibt es die folgende Restriktion:
+Der Document Root wird - Vorgabe von linevast - immer mit dem Namen der subdomain enden. 
+Für Contao muss der Document Root aber immer auf ein Verzeichnis namens `web` zeigen. 
+Das lässt sich nur in Einklang bringen, wenn man die subdomain `web` nennt. Somit kann man real nur diese eine subdomain unter linevast mit Contao verwenden.
