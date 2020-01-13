@@ -16,8 +16,8 @@ Im **netcup Webhosting Control Panel (WCP)** muss in den **PHP-Einstellungen** d
 **open_basedir**: `{WEBSPACEROOT}{/}{:}{TMP}{/}{:}{/}var{/}lib{/}php5{/}sessions`
 
 Damit die Funktion `proc_open` zur Verfügung steht, muss in den PHP-Einstellungen das Feld **disable_functions** leer sein.
-**Nachtrag vom 13.01.2020:**
-Seit Januar kann das Feld "disable_functions" im Plesk-Panel nicht mehr konfiguriert werden. Es ist Verbindung mit dem Netcup-Support notwendig wenn etwas umgestellt werden muss.
+## **Nachtrag vom 13.01.2020:**
+Seit Januar 2020 kann das Feld "disable_functions" im Plesk-Panel nicht mehr konfiguriert werden. Es ist Verbindung mit dem Netcup-Support notwendig wenn etwas umgestellt werden muss.
 
 ### Memory Limit
 
