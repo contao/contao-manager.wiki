@@ -51,7 +51,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[w4w internetservices]]
 
 ## Schweiz
-
+* [[CompuTech Informatik AG]]
 * [[cyon]]
 * [[exigo ag]]
 * [[Hostfactory]]
