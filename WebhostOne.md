@@ -10,3 +10,12 @@
 
 ## Anmerkungen
 Die RAM-Power des Pakets "Single-App" reicht für Operationen via Contao Manager (ohne Cloud Resolver) bzw. Composer leider nicht mehr aus.
+
+Bei sehr alten Bestandskunden kann es passieren, dass veraltete Konfigurationseinstellungen in der php.ini definiert sind, die von neueren PHP-Versionen nicht unterstützt werden. Daher kommt es beim Ausführen aktueller PHP Binaries zu Fehlermeldungen. Wenn der Contao Manager angibt, die Binary nicht finden zu können, hilft es eventuell, [folgende Konfigurationseinstellungen im AdminPanel](https://www.webhostone.de/de/faq-programmiersprachen/wie-kann-ich-meine-php-ini-eintragungen-%C3%A4ndern.html) einzutragen (eventuell sind weitere Einträge nötig):
+
+```ini
+magic_quotes_gpc = Off
+magic_quotes_runtime = Off
+magic_quotes_sybase = Off
+allow_call_time_pass_reference = Off
+```
