@@ -27,7 +27,7 @@ Es empfiehlt sich bei Composer-Operationen das `memory_limit` manuell als Parame
 ### Änderung der PHP CLI Version
 
 Bisweilen kann es nötig sein, die PHP CLI Version zu ändern um ggf. die PHP Version 7.2 dort zu nutzen. Dazu gibt es [hier](https://all-inkl.com/wichtig/anleitungen/kas/ssh/dateiverwaltung/aenderung-der-php-cli-version_527.html) eine Anleitung.
-Optional kann auch die .user_bashrc unter dem Pfad /www/htdocs/w0123456/ angepasst werden, in dem man die entsprechende Zeil hinzufügt (w0123456 ersetzen mit dem Login-Name):
+Optional kann auch die .user_bashrc unter dem Pfad /www/htdocs/w0123456/ angepasst werden, in dem man die entsprechende Zeil hinzufügt (w0123456 ersetzen mit dem Login-Namen):
 ```
 alias php='/usr/bin/php55'
 alias php='/usr/bin/php56'
