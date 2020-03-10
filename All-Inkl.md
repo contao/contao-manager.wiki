@@ -23,3 +23,16 @@ Es empfiehlt sich bei Composer-Operationen das `memory_limit` manuell als Parame
 ```
 /usr/bin/php7.1 -d memory_limit=3G …
 ```
+
+### Änderung der PHP CLI Version
+
+Bisweilen kann es nötig sein, die PHP CLI Version zu ändern um ggf. die PHP Version 7.2 dort zu nutzen. Dazu gibt es [hier](https://all-inkl.com/wichtig/anleitungen/kas/ssh/dateiverwaltung/aenderung-der-php-cli-version_527.html) eine Anleitung.
+Optional kann auch die .user_bashrc unter dem Pfad /www/htdocs/w0123456/ angepasst werden, in dem man die entsprechende Zeil hinzufügt (w0123456 ersetzen mit dem Login-Name):
+```
+alias php='/usr/bin/php55'
+alias php='/usr/bin/php56'
+alias php='/usr/bin/php70'
+alias php='/usr/bin/php71'
+alias php='/usr/bin/php72'
+```
+Um die Änderungen wirksam werden zu lassen ist ein erneuter Login oder der Befehl "source /.bashrc" notwendig.
