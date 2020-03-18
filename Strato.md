@@ -33,7 +33,7 @@ Status 23.11.2019: Website nach "Pakete aktualisieren" nicht mehr erreichbar (HT
 Im Strato-Paket "PowerWeb Starter", mit PHP 7.2 sind das "Contao 4 manager bundle" (Version 4.4.39) sowie 10 Drittanbieter-Erweiterungen nicht aktualisierbar. Der "Testlauf" ist zwar erfolgreich, bei der tatsächlichen Paketaktualisierung wird der Hintergrundprozess jedoch unerwartet beendet. Es kommt der Contao-Manager-Dialog "Systemwiederherstellung". Eine "automatische Reparatur" schlägt fehl. Anstelle zu versuchen, die Installation im abgesicherten Modus von Hand zu reparieren, wurde die Website mittels "STRATO BackupControl" wiederhergestellt.  
 "Pakete aktualisieren" funktioniert weder mit aktiviertem noch mit deaktiviertem Strato PHP Boost.
 
-**Status März 2020**
-Habe zwei Seiten erfolgreich bei Strato installieren und aktualisieren können:
+Status März 2020:
+Habe zwei Seiten erfolgreich bei Strato installieren und aktualisieren können.
 1) Contao 4.4 via Contao Manager mit 12 Erweiterungen (inkl. MetaModels) nach Update erfolgreich auf dem Server gespielt (STRATO PowerWeb Starter, erstellt 2009)
 2) Contao 4.9 via Contao Manager mit 10 Erweiterungen, befindet sich noch in Entwicklung (STRATO Hosting Starter, erstellt 2020)
