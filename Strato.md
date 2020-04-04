@@ -37,3 +37,10 @@ Status März 2020:
 Habe zwei Seiten erfolgreich bei Strato installieren und aktualisieren können.
 1) Contao 4.4 via Contao Manager mit 12 Erweiterungen (inkl. MetaModels) nach Update erfolgreich auf dem Server gespielt (STRATO PowerWeb Starter, erstellt 2009)
 2) Contao 4.9 via Contao Manager mit 10 Erweiterungen, befindet sich noch in Entwicklung (STRATO Hosting Starter, erstellt 2020)
+
+Status 04.04.2020: Bei der Installation von Contao 4.9 kann es zu Problemen kommen die dazu führen dass eine zuvor funktionierende Seite lediglich den HTTP 500 error code sendet. Nach einigen Versuchen liegt die Vermutung nahe, dass dies an Stratos MySQL InnoDB settings liegen könnte. Folgendes vorgehen kann dies lösen: 
+1. Entsprechend der Systemanforderungen die Datei "app/config/config.yml" anlegen, siehe dazu [hier](https://github.com/contao/managed-edition/blob/4.9/README.md#innodb-large-prefix)
+2. Im Contao Manager die Version "4.8.*" installieren
+3. Die Installation abschließen und die Datenbank aktualisieren (Dabei werden Anweisungen zu InnoDB gemacht)
+4. Im Contao Manager die Version "4.9.x" installieren (Eventuell ist dies auch direkt möglich)
+Zudem gilt zu beachten dass die notwendige PHP version (7.2) im Strato Kundenbackend eingestellt ist!
