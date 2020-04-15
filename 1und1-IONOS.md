@@ -23,3 +23,5 @@ Tarife: Homepage Business und Tarif Website 5.0
 Einzig ist mir aufgefallen, dass die Konfiguration nicht automatisch erkannt wurde. Ich hab dann 1&1 gewählt. Wobei der Anbieter jetzt 1&1 IONOS heißt. - CF
 
 22.10.2019: Habe gerade Contao 4.4 bei Ionos in einem 1&1 Starter Vertrag problemlos installiert, bzw. die lokale Installation umgezogen über den Contao-Manager. Nichts zu beanstanden.
+
+15.4.2020: Es kann vorkommen, dass man den Manager (Version 1.2.4) nicht starten kann. Es erscheint im Manager eine Fehlermeldung: `Runtime Notice: date(): We selected 'Europe/Berlin' for 'CEST/2.0/DST' instead`. Diese Fehlermeldung behebt man am besten wenn man im `web/` -Order eurer Contao-Installation eine php.ini reinschiebt und folgenden Inhalt darin platziert: `date.timezone = Europe/Berlin`. Außerdem sollte man diesen Forum-Eintrag durchlesen: [https://community.contao.org/de/showthread.php?71656-Runtime-Notice-date()](https://community.contao.org/de/showthread.php?71656-Runtime-Notice-date())
