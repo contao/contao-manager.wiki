@@ -5,8 +5,8 @@
 
 ## Unterstützte Pakete
 
-* [Multi-Tarife](https://alfahosting.de/webhosting-professionell/)
-* [Business-Tarife](https://alfahosting.de/business-hosting/)
+* [Multi-Tarife](https://alfahosting.de/webhosting/)
+* [Business-Tarife](https://alfahosting.de/webhosting/)
 
 ## Hinweise
 
