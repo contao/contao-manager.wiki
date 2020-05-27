@@ -1,7 +1,9 @@
 # easyname
 
 * Webseite: <https://www.easyname.at/>
-* PHP-Pfad: `/usr/bin/php{major}`
+* PHP-Pfade:
+  * `/usr/bin/php{major}`
+  * `/usr/bin/php{major}{minor}`
 
 ## Nicht unterstützte Pakete
 
