@@ -15,6 +15,8 @@ Zu schaffende Voraussetzungen:
 3. Kopiere den Contao-Check und die `contao-manager.phar.php` in das Verzeichnis `web`.
 4. Contao wird dann durch den Contao-Manager eine Ebene über `web` installiert.
 
-PHP ist wählbar von 4.4 bis 7.3.
+Der DocumentRoot für die Hauptdomain kann nur über den support geändert werden. Für subdomains gibt es einen passenden Dialog.
 
-DB ist MariaDB 10.3.18.
+PHP ist wählbar von 4.4 bis 7.4.
+
+DB ist MariaDB 10.3.22.
