@@ -1,4 +1,5 @@
 * Webseite: [https://www.united-domains.de/](https://www.united-domains.de/)
+* PHP-Pfad: `/usr/bin/php{major}.{minor}`
 ## Unterstützte Pakete:
 * [S, M, L](https://www.united-domains.de/email_website/webspace) (nur M getestet)
 ## Erfahrungen
