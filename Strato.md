@@ -4,9 +4,6 @@
 * PHP-Pfad: `/opt/RZphp{major}{minor}/bin/php-cli` (Shared Hosting)
 * PHP-Pfad: `/usr/bin/php{major}{minor}` (Managed Server)
 
-* Bei Strato gibt es jetzt offenbar auch ein PHP CLI Binary, aufrufbar nach diesem Muster: `/opt/RZphp{major}{minor}/bin/php-cli`
-
-
 ## Anmerkungen
 
 Bei Strato fehlt in allen Shared-Hosting-Paketen die `intl`-Extension, die für den Betrieb von Contao 4 benötigt wird. Nach letzter Aussage des Strato-Supports wird die Extension auch nicht hinzugefügt.
