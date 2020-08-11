@@ -24,7 +24,10 @@ if ($request_method = POST) { set $no_cache 1; }
 #Kein Cache wenn in URLs ein Query String enthalten ist
 #if ($query_string != "") { set $no_cache 1; }
 
-#Kein Cache wenn ein Session Cookie gesetzt ist -> SESS[cookie-id]
-if ($http_cookie ~ "SESS") { set $no_cache 1; }
+#Folgede URLs nicht cachen (TYPO3 Admin)
+if ($request_uri ~* "/(contao/\S*)") { set $no_cache 1; }
+
+#Kein Cache wenn ein Session Cookie gesetzt ist -> PHPSESSID
+if ($http_cookie = "PHPSESSID") { set $no_cache 1; }
 
 ```
