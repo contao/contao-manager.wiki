@@ -13,7 +13,7 @@ Zu schaffende Voraussetzungen:
 1. Lege einen Domain-User und eine Domain an (Domain wird zuerst technisch angelegt, später bestellt)
 2. Navigiere zu $HOME des Domain-Users
 3. Lege die Verzeichnisse `contao` und `contao/web` an.
-4. Lösche die Verzeichnisse doms/<domain>/subs/www, doms/<domain>/subs-ssl/www und doms/<domain>/htdocs-ssl
+4. Lösche die Verzeichnisse doms/\<domain\>/subs/www, doms/<domain>/subs-ssl/www und doms/<domain>/htdocs-ssl
 5. Richte einen Symlink ein von /home/pacs/<Paketname>/users/<domain-user>/contao/web auf doms/<domain>/htdocs-ssl
 6. Lege eine php.ini mit deinen Änderungen an unter doms/<domain>/fastcgi-ssl (falls notwendig)
 7. Kopiere die `contao-manager.phar` in das Verzeichnis `contao/web` und rename zu contao-manager.phar.php
