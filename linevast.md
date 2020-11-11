@@ -20,3 +20,6 @@ Der DocumentRoot für die Hauptdomain kann nur über den support geändert werde
 PHP ist wählbar von 4.4 bis 7.4.
 
 DB ist MariaDB 10.3.22.
+
+Stand 11.11.2020:
+Den Docroot für Subdomains kann man mittlerweile von selbst im Kundencenter anpassen.
