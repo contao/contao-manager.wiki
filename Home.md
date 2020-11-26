@@ -73,6 +73,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[hosttech]]
 * [[Hoststar]]
 * [[jeff]]
+* [[Magenta]]
 * [[oja]]
 * [[World4You]]
 
