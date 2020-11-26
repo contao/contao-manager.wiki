@@ -1,6 +1,6 @@
 # Magenta Webhosting - Business
 
-* Webseite: <https://www.magenta.at/b>
+* Webseite: <https://www.magenta.at/>
 
 ## Unterstützte Pakete
 
