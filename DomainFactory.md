@@ -2,6 +2,7 @@
 
 * Webseite: <https://www.df.eu/>
 * PHP-Pfad: `/usr/local/bin/php{major}-{major}{minor}LATEST-CLI`
+* [24.03.2021] PHP-Pfad: `/usr/bin/php{major}{minor}` oder einfach `php{major}{minor}`
 
 ## Unterstützte Pakete
 
