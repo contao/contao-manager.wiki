@@ -78,7 +78,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[World4You]]
 
 ## Russland
-* [[REQ.RU]]
+* [[REG.RU]]
 
 # Hilf mit!
 
