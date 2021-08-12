@@ -8,6 +8,7 @@
 
 * [Managed Server](https://www.df.eu/de/server-hosting/)
 * Managed Hosting Pro (wird nicht mehr angeboten)
+* Managed Hosting 64 (alle Pakete ab Basic)
 
 ## Nur über SSH-Konsole unterstützte Pakete
 
@@ -59,3 +60,7 @@ session.gc_probability = 0
 ```
 
 session.gc_probability steht standardmäßig auf 1. Dadurch kommt es im Dev-Modus gelegentlich zu Fehlermeldungen, weil Contao das Temp-Verzeichnis auf dem Server leeren will, was bei Domainfactory verboten ist.
+
+### Tarif "ManagedHosting64"
+
+12.08.2021 Ich habe mehrere Contao4-Websites bei DF auf den neuen 64-bit-Servern laufen, in unterschiedlichen Pakaten ab Basic. Der ContaoManager funktioniert ohne Probleme, solange man bei der Auswahl der PHP-Version die "sicheren Einstellungen" deaktiviert, was allow_url_fopen automatisch auf "On" setzt. PHP8 und MariaDB (Standard) sind verfügbar.
