@@ -8,7 +8,7 @@
 
 * [Managed Server](https://www.df.eu/de/server-hosting/)
 * Managed Hosting Pro (wird nicht mehr angeboten)
-* Managed Hosting 64 (alle Pakete ab Basic)
+* [ManagedHosting64](https://www.df.eu/de/webhosting/)
 
 ## Nur über SSH-Konsole unterstützte Pakete
 
