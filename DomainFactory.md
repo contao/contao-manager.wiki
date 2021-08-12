@@ -48,6 +48,10 @@ Das Installieren von weiteren Paketen war im Contao-Manager allerdings nicht mö
 
 19.11.2018 Ich konnte bis jetzt in einigen Paketen mit diesem Tarif Contao über den Manager installieren - der Support hat mir geraten, in der php.ini das Memory-Limit auf die in diesem Tarif erlaubten 128 MB anzuheben. Damit hat es dann einwandfrei geklappt. Mit der Composer-Cloud lassen sich dann auch Erweiterungen problemlos installieren. (Birgit Riese)
 
+### Tarife "ManagedHosting64"
+
+12.08.2021 Ich habe mehrere Contao4-Websites bei DF auf den neuen 64-bit-Servern laufen, in unterschiedlichen Pakaten ab Basic. Der ContaoManager funktioniert ohne Probleme, solange man bei der Auswahl der PHP-Version die "sicheren Einstellungen" deaktiviert, was allow_url_fopen automatisch auf "On" setzt. PHP8 und MariaDB (Standard) sind verfügbar.
+
 ## Einstellungen in der php.ini
 
 Beispiel für PHP 7.71 stable:
@@ -60,7 +64,3 @@ session.gc_probability = 0
 ```
 
 session.gc_probability steht standardmäßig auf 1. Dadurch kommt es im Dev-Modus gelegentlich zu Fehlermeldungen, weil Contao das Temp-Verzeichnis auf dem Server leeren will, was bei Domainfactory verboten ist.
-
-### Tarif "ManagedHosting64"
-
-12.08.2021 Ich habe mehrere Contao4-Websites bei DF auf den neuen 64-bit-Servern laufen, in unterschiedlichen Pakaten ab Basic. Der ContaoManager funktioniert ohne Probleme, solange man bei der Auswahl der PHP-Version die "sicheren Einstellungen" deaktiviert, was allow_url_fopen automatisch auf "On" setzt. PHP8 und MariaDB (Standard) sind verfügbar.
