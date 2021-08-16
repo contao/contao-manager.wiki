@@ -1,7 +1,7 @@
 
 
-Plesk
+Plesk Installationen
 
-PHP Ginary
+Pfad: PHP Binary
 
 /opt/plesk/php/<major>.<minor>/bin/php
