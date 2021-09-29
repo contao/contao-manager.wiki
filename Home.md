@@ -81,7 +81,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 ## Russland
 * [[REG.RU]]
 
-## United Kindon
+## United Kingdom
 * [[Redwax Cloud Hosting]]
 
 # Hilf mit!
