@@ -64,6 +64,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[Metanet]]
 * [[Netland]]
 * [[NetZone]]
+* [[Novatrend]]
 * [[webkeeper]]
 * [[Webland]]
 
