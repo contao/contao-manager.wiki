@@ -11,4 +11,4 @@
 
 ## Softwaremanager (1-Klick-Installation)
 
-Contao steht als 1-Klick-Installation zur Verfügung. Eine Anpassung bzgl. CLI-Pfade ist nicht nötig.
+Contao steht nicht mehr als 1-Klick-Installation zur Verfügung (12/2021). 
