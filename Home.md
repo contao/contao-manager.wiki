@@ -47,6 +47,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[Uberspace]]
 * [[UD Media]]
 * [[United Domains]]
+* [[Variomedia]]
 * [[webgo]]
 * [[WebhostOne]]
 * [[Webhosting Franken]]
