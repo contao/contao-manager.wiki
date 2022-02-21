@@ -48,3 +48,14 @@ _Anmerkung:_ Nur weil der Contao Manager nicht funktioniert, heißt das nicht, d
 
 Contao 4.8 mit Contao-Manager über Composer-Cloud läuft ohne Probleme auf Host Europes Managed Server.
 
+***
+
+21.02.2022:
+
+Wenn man beim Start des contao-managers eine Fehlermeldung bekommt das er keine Berechtung hat in den temp-Folder zu schreiben, liegt es höchstwahrscheinlich daran das der Pfad per php-cli nicht richtig bei Host-Europe einigestellt ist. Das kann man anpassen in dem man im contao-manager - Verzeichnis eine Datei php.ini anlegt und dort folgende Zeile einträgt:
+
+`sys_temp_dir=/is/htdocs/user_tmp/wpxxxx_xxxx`
+
+Den letzten Part ersetzt man dann mit den richtigen Temp-Verzeichnis-Namen. Dieser ist wohl im KIS unter Informationen zufinden. Man kann diesen aber auch per PHP mit dem Kommando sys_get_temp_dir() herrausfinden.
+
+Bei dem nächsten Reload des contao-managers im Browser sollte er dann erfolgreich die Tests durchlaufen.
