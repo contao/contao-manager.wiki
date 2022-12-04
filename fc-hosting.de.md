@@ -18,5 +18,5 @@
 
 Eine Installationsanleitung ist hier zu finden:
 https://www.fc-hosting.de/contao/index.php
-Empfehle die Installation mit dem App-Installer des Providers.
+Ich empfehle die Installation mit dem App-Installer des Providers.
 Wer Contao via SSH verwalten will, braucht das Profi- oder Businesspaket oder einen der CloudServer.
