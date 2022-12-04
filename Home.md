@@ -14,6 +14,7 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[bytecamp]]
 * [[Celeros]]
 * [[dogado]]
+* [[fc-hosting.de]]
 * [[DomainFactory]]
 * [[ETES]]
 * [[eu-mart.net]]
@@ -36,7 +37,9 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[Mittwald]]
 * [[netcup]]
 * [[nodeeps]]
-* [[Profihost]]
+* [[Profih
+***
+ost]]
 * [[schwarzkünstler]]
 * [[Serverprofis]]
 * [[SPIEGLHOF media]]
