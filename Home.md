@@ -83,9 +83,6 @@ Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Event
 * [[oja]]
 * [[World4You]]
 
-## Russland
-* [[REG.RU]]
-
 ## United Kingdom
 * [[Redwax Cloud Hosting]]
 
