@@ -24,6 +24,12 @@ Es empfiehlt sich bei Composer-Operationen das `memory_limit` manuell als Parame
 /usr/bin/php7.1 -d memory_limit=3G …
 ```
 
+Das allgemeine PHP-Memorylimit kann über die `.user.ini` erhöht werden. Füge dort folgenden Eintrag hinzu:
+```
+memory_limit=512M
+```
+ 
+
 ### Änderung der PHP CLI Version
 
 Bisweilen kann es nötig sein, die PHP CLI Version zu ändern um ggf. die PHP Version 7.2 dort zu nutzen. Dazu gibt es [hier](https://all-inkl.com/wichtig/anleitungen/kas/ssh/dateiverwaltung/aenderung-der-php-cli-version_527.html) eine Anleitung.
