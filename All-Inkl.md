@@ -24,7 +24,7 @@ Es empfiehlt sich bei Composer-Operationen das `memory_limit` manuell als Parame
 /usr/bin/php7.1 -d memory_limit=3G …
 ```
 
-Das allgemeine PHP-Memorylimit kann bis PHP 8 über die `.htaccess` und ab PHP 8 über die `.user.ini` erhöht werden. Die Datei sollte unter `/web` bzw. `/public` erstellt werden.
+Das allgemeine PHP-Memorylimit kann bis PHP 8 über die `.htaccess` und ab PHP 8 über die `.user.ini` erhöht werden. Die Datei `.user.ini` sollte unter `/web` bzw. `/public` erstellt werden.
 Füge dort den folgenden Eintrag hinzu:
 ```
 memory_limit=512M
