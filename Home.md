@@ -1,6 +1,23 @@
-# Hosting-Anbieter
+# Erfahrungen mit Hosting-Anbieter und Contao
 
-Bei den nachfolgenden Hosting-Anbietern wurde der Contao Manager getestet. Eventuelle Probleme sowie deren Lösungen sind auf den jeweiligen Unterseiten vermerkt.
+Wenn es darum geht, eine passende Hosting-Lösung für Contao zu finden, kann es schnell unübersichtlich werden. Doch zum Glück gibt es die Erfahrungswerte aus der Contao-Community, auf die wir uns stützen können. Um diese Liste möglichst umfangreich zu gestalten, brauchen wir jedoch auch deine Hilfe!
+
+Teile uns gerne deine Erfahrungen mit, die du mit den entsprechenden Hostern und Contao gemacht hast. So können wir anderen Nutzern helfen, die richtige Entscheidung zu treffen.
+
+Die aktuellen Systemvoraussetzungen von Contao findest du im [Handbuch](https://docs.contao.org/manual/de/installation/systemvoraussetzungen/).
+
+Der aktuelle Contao Manager erkenntin der Regel die entsprechende PHP-Konfiguration automatisch, darüber hinaus ist es dennoch interessant zu wissen:
+- Wo läuft Contao und wo nicht?
+- In welchen Tarifen wurde Contao geprüft?
+- Gibt es spezielle Einstellungen, die beachteten werden müssen?
+
+Die Informationen zu den einzelnen Hosting-Anbietern sind auf den jeweiligen Unterseiten vermerkt. Du kannst bestehende Einträge direkt bearbeiten oder fehle Einträge ergänzen. 
+
+## Hoster aus:
+- [Deutschland](#Deutschland)
+- [Schweiz](#Schweiz)
+- [Österreich](#Österreich)
+- [United Kingdom](#United-Kingdom)
 
 ## Deutschland
 
