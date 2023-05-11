@@ -6,7 +6,7 @@ Teile uns gerne deine Erfahrungen mit, die du mit den entsprechenden Hostern und
 
 Die aktuellen Systemvoraussetzungen von Contao findest du im [Handbuch](https://docs.contao.org/manual/de/installation/systemvoraussetzungen/).
 
-Der aktuelle Contao Manager erkenntin der Regel die entsprechende PHP-Konfiguration automatisch, darüber hinaus ist es dennoch interessant zu wissen:
+Der aktuelle Contao Manager erkennt in der Regel die entsprechende PHP-Konfiguration automatisch, darüber hinaus ist es dennoch interessant zu wissen:
 - Wo läuft Contao und wo nicht?
 - In welchen Tarifen wurde Contao geprüft?
 - Gibt es spezielle Einstellungen, die beachteten werden müssen?
