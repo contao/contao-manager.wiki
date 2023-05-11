@@ -11,7 +11,7 @@ Der aktuelle Contao Manager erkennt in der Regel die entsprechende PHP-Konfigura
 - In welchen Tarifen wurde Contao geprüft?
 - Gibt es spezielle Einstellungen, die beachteten werden müssen?
 
-Die Informationen zu den einzelnen Hosting-Anbietern sind auf den jeweiligen Unterseiten vermerkt. Du kannst bestehende Einträge direkt bearbeiten oder fehle Einträge ergänzen. 
+Die Informationen zu den einzelnen Hosting-Anbietern sind auf den jeweiligen Unterseiten vermerkt. Du kannst bestehende Einträge direkt bearbeiten und fehlende Einträge ergänzen. 
 
 ## Hoster aus:
 - [Deutschland](#Deutschland)
