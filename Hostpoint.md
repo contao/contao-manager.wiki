@@ -7,6 +7,8 @@
 
 * [Standard, Smart, Business](https://www.hostpoint.ch/webhosting/webhosting.html)
 
+## Anmerkungen
+
 Folgende Werte können in die .user.ini Datei (im root Verzeichnis) geschrieben werden um die Limite zu erhöhen:
 `memory_limit = 1024M`
 `post_max_size = 256M`
