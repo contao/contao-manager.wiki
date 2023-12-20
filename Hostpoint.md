@@ -18,4 +18,7 @@ Folgende Werte können in die .user.ini Datei (im root Verzeichnis) geschrieben 
 `opcache.revalidate_freq=0`
 Wird für die Erweiterung contao-url-rewrite benötigt. Ansonsten gibt es den Fehler «Failed to remove file… »
 
-Laut Support kann 'max_allowed_packet' von Seiten Hostpoint nicht erhöt werden.
+Supportnachricht vom 19.12.2023:
+> Die Anpassung von max_allowed_packet & innodb_page_size ist ab einem Flex M Server möglich, auf einem Shared Hosting ist dies leider nicht möglich.
+> Derzeit wird ein Webhosting Standard für 15.90CHF/Monat bezogen.
+Der benötigte Flex Server M würde sich auf 170CHF/Monat belaufen.
