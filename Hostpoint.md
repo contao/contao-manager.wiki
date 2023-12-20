@@ -15,6 +15,7 @@ Folgende Werte können in die .user.ini Datei (im root Verzeichnis) geschrieben 
 `max_execution_time = 180`
 `max_input_time = 120`
 
+Laut Support kann 'max_allowed_packet' von Seiten Hostpoint nicht erhöt werden.
 
 `opcache.revalidate_freq=0`
 Wird für die Erweiterung contao-url-rewrite benötigt. Ansonsten gibt es den Fehler «Failed to remove file… »
