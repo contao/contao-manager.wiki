@@ -5,6 +5,6 @@ Folgende Werte können in die .user.ini Datei geschrieben werden um die Limite z
 `max_execution_time = 180`
 `max_input_time = 120`
 
-Wird für die Erweiterung contao-url-rewrite benötigt. Ansonsten gibt es den Fehler «Failed to remove file… »
-`opcache.revalidate_freq=0`
 
+`opcache.revalidate_freq=0`
+Wird für die Erweiterung contao-url-rewrite benötigt. Ansonsten gibt es den Fehler «Failed to remove file… »
