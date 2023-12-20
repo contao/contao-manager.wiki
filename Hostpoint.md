@@ -16,7 +16,7 @@ Folgende Werte können in die .user.ini Datei (im root Verzeichnis) geschrieben 
 `max_input_time = 120`
 
 `opcache.revalidate_freq=0`
-Wird für die Erweiterung contao-url-rewrite benötigt. Ansonsten gibt es den Fehler «Failed to remove file… »
+wird für die Erweiterung contao-url-rewrite benötigt. Ansonsten gibt es den Fehler «Failed to remove file… »
 
 Supportnachricht vom 19.12.2023:
 > Die Anpassung von max_allowed_packet & innodb_page_size ist ab einem Flex M Server möglich, auf einem Shared Hosting ist dies leider nicht möglich.
