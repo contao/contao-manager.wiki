@@ -9,7 +9,7 @@
 
 ## Anmerkungen
 
-Folgende Werte können in die .user.ini Datei (im root Verzeichnis) geschrieben werden, um die Limite zu erhöhen:
+Folgende Werte können in die .user.ini Datei (im root Verzeichnis) geschrieben werden, um die Limiten zu erhöhen:
 `memory_limit = 1024M`
 `post_max_size = 256M`
 `max_execution_time = 180`
