@@ -5,8 +5,7 @@
 
 ## Unterstützte Pakete
 
-* [easyhosting](https://www.hosttech.de/webhosting/easy)
-* [premiumhosting](https://www.hosttech.de/webhosting/premium)
+* [webhosting](https://www.hosttech.de/webhosting)
 
 ## Anmerkungen
 Die PHP-Version und diverse PHP-Einstellungen können direkt im PLESK vorgenommen werden.
