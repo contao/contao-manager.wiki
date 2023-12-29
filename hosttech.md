@@ -5,7 +5,7 @@
 
 ## Unterstützte Pakete
 
-* [webhosting](https://www.hosttech.de/webhosting)
+* [webhosting](https://www.hosttech.de/webhosting) - Contao läuft laut Support aber nur auf Subdomains.
 
 ## Anmerkungen
 Die PHP-Version und diverse PHP-Einstellungen können direkt im PLESK vorgenommen werden.
