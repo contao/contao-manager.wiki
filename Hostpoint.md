@@ -27,7 +27,7 @@ Der benötigte Flex Server M würde sich auf 170CHF/Monat belaufen.
 ### Fehlermeldung nach Datenbank-Update 
 `ALTER TABLE tl_module ADD rsts_thumbs_height VARCHAR(64) CHARACTER SET ascii DEFAULT \'1x1\' NOT NULL COLLATE ``ascii_bin`
 
-Supportnachricht von Rocksolid:
+Supportnachricht von RockSolid:
 > Navigieren Sie bitte in phpMyAdmin zur Tabelle `tl_module` und klicken dort auf den Reiter „Struktur“. Ganz unten links finden Sie den Informations-Bereich „Speicherplatzverbrauch“ an dessen Ende sich der Link „Optimiere Tabelle“ befindet. Nachdem Sie diese Optimierung durch Klick auf den Link durchgeführt haben, sollte das Datenbankupdate über den Manager wieder wie gewohnt funktionieren.
 
 Nach der Optimierung der Tabelle gabe es keine Fehlermelung mehr.
