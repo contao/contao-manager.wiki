@@ -21,7 +21,7 @@ wird für die Erweiterung contao-url-rewrite benötigt. Ansonsten gibt es den Fe
 Supportnachricht vom 19.12.2023:
 > Die Anpassung von max_allowed_packet & innodb_page_size ist ab einem Flex M Server möglich, auf einem Shared Hosting ist dies leider nicht möglich.
 > Derzeit wird ein Webhosting Standard für 15.90CHF/Monat bezogen.
-Der benötigte Flex Server M würde sich auf 170CHF/Monat belaufen.
+Der benötigte Flex Server M würde sich auf 170CHF/Monat belaufen.<br>
 Edit: Wahrscheinlich ist es 17.90/Monat und der Support hatte sich geirrt oder vertippt.
 
 ## Fehlermeldungen
