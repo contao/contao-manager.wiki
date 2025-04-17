@@ -10,7 +10,11 @@
 ## Anmerkungen
 
 17.04.2025
+
 PHP-Einstellungen der Domain müssen kontrolliert werden. open_basedir muss auf `{WEBSPACEROOT}{/}{:}{TMP}{/}{:}{/}var{/}lib{/}php{/}sessions` eingestellt sein.
+
+***
+
 
 Der Contao Manager funktioniert auch mit den alten Tarifen "WebExpert M" und "WebExpert S" (getestet mit wenigen Abhängigkeiten).
 
