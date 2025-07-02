@@ -14,3 +14,6 @@ Es ist wichtig, dass bei einer neuen Bestellung eine Platzhalterdomain genutzt w
 
 Solltest du keine Platzhalterdomain für die Hauptdomain haben, musst du den Dokument-Root über den Support ändern lassen.
 
+### PHP-Extensions
+Wenn es zu Problemen mit Umlauten bzw. dem Zeichensatz kommt, dann sollte Folgendes geprüft werden:
+Die PHP-Extensions `mysqli` und `pdo_mysql` müssen durch `nd_mysqli` und `nd_pdo_mysql` ersetzt werden.
