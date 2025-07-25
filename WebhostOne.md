@@ -19,3 +19,15 @@ magic_quotes_runtime = Off
 magic_quotes_sybase = Off
 allow_call_time_pass_reference = Off
 ```
+
+## Einrichten einer Subdomain
+Stand: 25.07.2025 – Adminpanel 2.0
+
+**Einstellungen:**
+- Subdomain-Typ: Expert
+- Basisordner: `contao5` (Pfad zum Contao-Hauptverzeichnis, ohne public)
+- Autosubdomain: Nein
+- Reiter “Umleitung”:
+  - Option: Kein Flag setzen
+  - Weiterleitungspfad: `/public/`
+- ggf. im DNS noch die Subdomain eintragen
