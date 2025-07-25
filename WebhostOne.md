@@ -31,3 +31,8 @@ Stand: 25.07.2025 – Adminpanel 2.0
   - Option: Kein Flag setzen
   - Weiterleitungspfad: `/public/`
 - ggf. im DNS noch die Subdomain eintragen
+
+Wenn es nach der Installation zu Darstellungsfehlern kommt, dann ggf. die Berechtigungen im Dateisystem noch mal prüfen und anpassen.
+Rechte per Konsole ändern:
+`find . -type f -exec chmod 644 {} \;`
+`find . -type d -exec chmod 755 {} \;`
