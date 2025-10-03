@@ -3,10 +3,8 @@
 * Webseite: <https://www.webhostone.de/>
 * PHP-Pfad: `/usr/bin/php{major}{minor}`
 
-## Unterstützte Pakete
-
-* [Multi-App](https://www.webhostone.de/webspace.html)
-* [Power-App](https://www.webhostone.de/webspace.html)
+## Anmerkung vom 03.10.2025
+Bei den alten Hosting-Paketen kommt es zu Problemen beim Setzen der korrekten Datei-Berechtigungen. Empfohlen werden die neuen Hosting-Pakete mit NextGen-Adminpanel. Hier treten diese Probleme nicht mehr auf, da der Apache-Prozess direkt vom jeweiligen User gestartet wird. Die Pakete befinden sich derzeit noch in der Beta-Phase und müssen über den Support angefragt werden.
 
 ## Anmerkungen
 Die RAM-Power des Pakets "Single-App" reicht für Operationen via Contao Manager (ohne Cloud Resolver) bzw. Composer leider nicht mehr aus.
