@@ -3,11 +3,11 @@
 * Webseite: <https://uberspace.de/>
 * Anleitung bei Uberspace: <https://lab.uberspace.de/guide_contao.html>
 * PHP-Pfad Uberspace 7: `/usr/bin/php` 
-* PHP-Pfad Uberspace 6: `/package/host/localhost/php-{major}.{minor}/bin/php`
+* PHP-Pfad Uberspace 8: `/usr/bin/php`
 
 ## Unterstützte Pakete
 
-* [Uberspace 6, 7](https://uberspace.de/)
+* [Uberspace 7, 8](https://uberspace.de/)
 
 ## Anmerkungen
 
