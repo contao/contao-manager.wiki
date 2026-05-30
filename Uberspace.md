@@ -1,7 +1,8 @@
 # Uberspace
 
 * Webseite: <https://uberspace.de/>
-* Anleitung bei Uberspace: <https://lab.uberspace.de/guide_contao.html>
+* [Anleitung für Uberspace 7](https://lab.uberspace.de/guide_contao.html)
+* [Anleitung für Uberspace 8](https://u8lab.uberspace.de/guide_contao/)
 * PHP-Pfad Uberspace 7: `/usr/bin/php` 
 * PHP-Pfad Uberspace 8: `/usr/bin/php`
 
